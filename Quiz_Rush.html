@@ -1443,7 +1443,8 @@ async function signInWithProvider(kind,consentInput){
    try{sessionStorage.setItem("qr_finish_login_on_return","1")}
    catch(error){console.warn("Could not save the post-sign-in return state.",error)}
   }
-  await firebaseAuth.signInWithRedirect(provider);
+  if(kind==="facebook")await firebaseAuth.signInWithPopup(provider);
+  else await firebaseAuth.signInWithRedirect(provider);
  }catch(error){try{sessionStorage.removeItem("qr_finish_login_on_return")}catch(storageError){console.warn("Could not clear the pending sign-in state.",storageError)}console.error("Firebase sign-in failed.",error);setAccountStatus(authErrorMessage(error))}
  finally{updateAccountUI();refreshConsentControls()}
 }
