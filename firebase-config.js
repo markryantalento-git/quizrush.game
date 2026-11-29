@@ -1,5 +1,5 @@
 window.QUICK_RUSH_FIREBASE_CONFIG = {
-  apiKey: "AIzaSyDzSZsIKjT50WJhpYPg8pfp1ImTd_7H0mI",
+  apiKey: "AIzaSyDfL1BlM6xGcziuK37zhwCYDBikGvOqbhk",
   authDomain: "quick-rush-69eb8.firebaseapp.com",
   databaseURL: "https://quick-rush-69eb8-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "quick-rush-69eb8",
