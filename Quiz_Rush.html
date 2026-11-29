@@ -4,6 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#b9e8e8">
+<meta name="description" content="Run, learn, and shine in Quiz Rush — a cute school-themed runner game.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quiz Rush">
+<meta property="og:title" content="Quiz Rush — Learn · Run · Shine">
+<meta property="og:description" content="Run, learn, and shine in a cute school-themed runner game.">
+<meta property="og:url" content="https://markryantalento-git.github.io/quizrush.game/Quiz_Rush.html">
+<meta property="og:image" content="https://markryantalento-git.github.io/quizrush.game/icons/quick-rush-share.png">
+<meta property="og:image:secure_url" content="https://markryantalento-git.github.io/quizrush.game/icons/quick-rush-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quiz Rush school-runner logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quiz Rush — Learn · Run · Shine">
+<meta name="twitter:description" content="Run, learn, and shine in a cute school-themed runner game.">
+<meta name="twitter:image" content="https://markryantalento-git.github.io/quizrush.game/icons/quick-rush-share.png">
+<link rel="icon" type="image/svg+xml" href="./icons/quick-rush-512.svg">
 <link rel="manifest" href="./manifest.webmanifest">
 <title>Quiz Rush</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap">
@@ -873,8 +890,8 @@ button:active{animation:button-squish .2s ease-out}
     </button>
     <p id="installStatus" aria-live="polite">Install requires a supported browser and secure HTTPS hosting.</p>
     <div class="entry-separator">OR SIGN IN</div>
-    <button class="auth-choice google" id="googleSignIn" type="button" aria-describedby="authSetupNote"><span class="auth-brand google-brand" aria-hidden="true"><svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94a11.05 11.05 0 0 1-4.8 7.24l7.73 5.99c4.52-4.18 7.11-10.33 7.11-17.7Z"/><path fill="#FBBC05" d="M10.53 28.59a14.4 14.4 0 0 1 0-9.18l-7.98-6.19a24 24 0 0 0 0 21.56l7.98-6.19Z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.9-5.76l-7.73-5.99c-2.15 1.45-4.92 2.3-8.17 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48Z"/></svg></span>Sign up / in with Google</button>
-    <button class="auth-choice facebook" id="facebookSignIn" type="button" aria-describedby="authSetupNote"><span class="auth-brand" aria-hidden="true">f</span>Sign up / in with Facebook</button>
+    <button class="auth-choice google" id="googleSignIn" type="button" aria-describedby="authSetupNote"><span class="auth-brand google-brand" aria-hidden="true"><svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94a11.05 11.05 0 0 1-4.8 7.24l7.73 5.99c4.52-4.18 7.11-10.33 7.11-17.7Z"/><path fill="#FBBC05" d="M10.53 28.59a14.4 14.4 0 0 1 0-9.18l-7.98-6.19a24 24 0 0 0 0 21.56l7.98-6.19Z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.9-5.76l-7.73-5.99c-2.15 1.45-4.92 2.3-8.17 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48Z"/></svg></span>Play With Google</button>
+    <button class="auth-choice facebook" id="facebookSignIn" type="button" aria-describedby="authSetupNote"><span class="auth-brand" aria-hidden="true">f</span>Play With Facebook</button>
     <p class="auth-note" id="authSetupNote">First sign-in creates your player account. Your unique ID is your leaderboard identity.</p>
     <label class="legal-check"><input id="welcomeLegalConsent" type="checkbox"><span>I have read and agree to the <a href="./terms.html" target="_blank" rel="noopener">Terms of Service</a> and acknowledge the <a href="./privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. Required before sign-in.</span></label>
     <button id="continueInBrowser" type="button">Continue in this browser (online)</button>
@@ -1084,9 +1101,9 @@ button:active{animation:button-squish .2s ease-out}
       <p id="profileAccountId">Not signed in · progress stays on this device.</p>
       <label class="legal-check"><input id="profileLegalConsent" type="checkbox"><span>I have read and agree to the <a href="./terms.html" target="_blank" rel="noopener">Terms of Service</a> and acknowledge the <a href="./privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. Required before sign-in.</span></label>
       <div class="account-auth-actions">
-        <button class="auth-choice google" id="profileGoogleSignIn" type="button"><span class="auth-brand google-brand" aria-hidden="true"><svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94a11.05 11.05 0 0 1-4.8 7.24l7.73 5.99c4.52-4.18 7.11-10.33 7.11-17.7Z"/><path fill="#FBBC05" d="M10.53 28.59a14.4 14.4 0 0 1 0-9.18l-7.98-6.19a24 24 0 0 0 0 21.56l7.98-6.19Z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.9-5.76l-7.73-5.99c-2.15 1.45-4.92 2.3-8.17 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48Z"/></svg></span>Google</button>
-        <button class="auth-choice facebook" id="profileFacebookSignIn" type="button"><span class="auth-brand" aria-hidden="true">f</span>Facebook</button>
-        <button class="big alt" id="profileSignOut" type="button" hidden>Sign out</button>
+        <button class="auth-choice google" id="profileGoogleSignIn" type="button"><span class="auth-brand google-brand" aria-hidden="true"><svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94a11.05 11.05 0 0 1-4.8 7.24l7.73 5.99c4.52-4.18 7.11-10.33 7.11-17.7Z"/><path fill="#FBBC05" d="M10.53 28.59a14.4 14.4 0 0 1 0-9.18l-7.98-6.19a24 24 0 0 0 0 21.56l7.98-6.19Z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.9-5.76l-7.73-5.99c-2.15 1.45-4.92 2.3-8.17 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48Z"/></svg></span>Play With Google</button>
+        <button class="auth-choice facebook" id="profileFacebookSignIn" type="button"><span class="auth-brand" aria-hidden="true">f</span>Play With Facebook</button>
+        <button class="big alt" id="profileSignOut" type="button" hidden>Logout</button>
       </div>
       <p id="profileAccountStatus" aria-live="polite"></p>
     </section>
@@ -1380,8 +1397,8 @@ function updateAccountUI(){
  if(profileId)profileId.textContent=authUser?"Signed in · Player ID: "+id:"Not signed in · progress stays on this device.";
  if(signOut)signOut.hidden=!authUser;
  $("#authSetupNote").textContent=authUser?"Signed in as "+(authUser.displayName||playerName)+" · Player ID: "+id:"First sign-in creates your player account. Your unique ID is your leaderboard identity.";
- $("#googleSignIn").lastChild.textContent=authUser?"Continue with another Google account":"Sign up / in with Google";
- $("#facebookSignIn").lastChild.textContent=authUser?"Continue with another Facebook account":"Sign up / in with Facebook";
+ $("#googleSignIn").lastChild.textContent="Play With Google";
+ $("#facebookSignIn").lastChild.textContent="Play With Facebook";
 }
 function refreshConsentControls(){
  const welcome=$("#welcomeLegalConsent"),profile=$("#profileLegalConsent");
@@ -1402,8 +1419,10 @@ function setLegalConsent(accepted){
 function setAccountStatus(message){$("#profileAccountStatus").textContent=message;$("#entryStatus").textContent=message}
 function authErrorMessage(error){
  const code=error&&error.code||"";
+ if(code.indexOf("auth/api-key-not-valid")===0||code==="auth/invalid-api-key")return "Firebase rejected this app's API key. Check that firebase-config.js uses the correct Firebase web app config and that its API key allows Firebase Authentication.";
  if(code==="auth/operation-not-allowed")return "This sign-in provider is not enabled for this Firebase project yet.";
  if(code==="auth/unauthorized-domain")return "This website domain is not authorized. Add it under Firebase Authentication → Settings → Authorized domains.";
+ if(code==="auth/operation-not-supported-in-this-environment")return "Online sign-in needs HTTPS or localhost. Open Quiz Rush from its hosted link or run it on localhost, not file://.";
  if(code==="auth/popup-blocked")return "Your browser blocked the sign-in popup. Allow popups for this site and try again.";
  if(code==="auth/popup-closed-by-user")return "The sign-in window was closed before finishing.";
  if(code==="auth/account-exists-with-different-credential")return "This email already uses another sign-in provider. Sign in with that provider first.";
@@ -1419,13 +1438,13 @@ async function signInWithProvider(kind,consentInput){
  try{
   await firebaseAuth.setPersistence(firebase.auth.Auth.Persistence.LOCAL);
   const provider=kind==="google"?new firebase.auth.GoogleAuthProvider():new firebase.auth.FacebookAuthProvider();
-  provider.setCustomParameters({prompt:"select_account"});
- const result=await firebaseAuth.signInWithPopup(provider);authUser=result.user;
- if(playerName==="Runner"&&authUser.displayName){playerName=authUser.displayName.trim().slice(0,14)||"Runner";S.name=playerName;try{localStorage.setItem("qr_name",playerName)}catch(error){console.warn("Could not save the profile name locally.",error)}}
- updateAccountUI();updateProfileUI();setPlayPath("account","Signed in · Player ID: "+publicPlayerId(authUser));
- try{await syncPlayerRecord();setAccountStatus("Account ready · Player ID: "+publicPlayerId(authUser))}
- catch(error){console.error("The account signed in, but its online profile could not sync.",error);setAccountStatus("Signed in · online profile sync failed. Check Firestore setup and rules. Player ID: "+publicPlayerId(authUser))}
- }catch(error){console.error("Firebase sign-in failed.",error);setAccountStatus(authErrorMessage(error))}
+  if(kind==="google")provider.setCustomParameters({prompt:"select_account"});
+  if(consentInput.id==="welcomeLegalConsent"){
+   try{sessionStorage.setItem("qr_finish_login_on_return","1")}
+   catch(error){console.warn("Could not save the post-sign-in return state.",error)}
+  }
+  await firebaseAuth.signInWithRedirect(provider);
+ }catch(error){try{sessionStorage.removeItem("qr_finish_login_on_return")}catch(storageError){console.warn("Could not clear the pending sign-in state.",storageError)}console.error("Firebase sign-in failed.",error);setAccountStatus(authErrorMessage(error))}
  finally{updateAccountUI();refreshConsentControls()}
 }
 async function signOutAccount(){
@@ -1474,10 +1493,17 @@ const WHEEL_SEGMENTS=[
  {kind:"medals",amount:2},{kind:"coins",amount:25},{kind:"miss"},{kind:"miss"}
 ];
 const WHEEL_COLORS={miss:"#ff9b9b",coins:"#ffd36b",medals:"#d7b4ee",mystery:"#ff9db7"};
-const GAME_VERSION="1.5.0";
+const GAME_VERSION="1.6.1";
 document.querySelectorAll("[data-game-version]").forEach(node=>{node.textContent=GAME_VERSION});
 const GAME_RELEASES=[
-{version:GAME_VERSION,date:"November 29, 2026",title:"Limited Roller Skates & Welcome Polish",intro:"A new limited skate accessory is available in the Store, and the install choice is now balanced in the welcome screen.",highlights:[
+{version:GAME_VERSION,date:"November 29, 2026",title:"Profile Logout Button",intro:"Signed-in players can now clearly find Logout in their profile.",highlights:[
+ {icon:"↪",title:"Logout from your profile",detail:"The profile account panel shows a Logout button while signed in. Signing out ends the Firebase session; local browser progress remains on this device."}
+],additions:{items:[],characters:[],powerups:[]}},
+{version:GAME_VERSION,date:"November 29, 2026",title:"Account Sign-In & Share Link Polish",intro:"Sign in through a full-page Google or Facebook authorization, and share Quiz Rush with its game logo preview.",highlights:[
+ {icon:"🔐",title:"Play With Google or Facebook",detail:"Sign-in now redirects to the selected provider for account authorization, then returns to Quiz Rush and creates or syncs the Firebase player profile."},
+ {icon:"🔗",title:"Quiz Rush link preview",detail:"Sharing the game link includes the Quiz Rush logo and a short game description."}
+],additions:{items:[],characters:[],powerups:[]}},
+{version:"1.5.0",date:"November 29, 2026",title:"Limited Roller Skates & Welcome Polish",intro:"A new limited skate accessory is available in the Store, and the install choice is now balanced in the welcome screen.",highlights:[
  {icon:"🛼",title:"Limited Roller Skates",detail:"A limited-edition skate accessory is available for 25 medal points. Preview the skates on your runner before buying or equipping them."},
  {icon:"📲",title:"Centered install option",detail:"The install icon and label are centered together inside the welcome-screen button."}
 ],additions:{items:["Limited Roller Skates — 25 medal points."],characters:[],powerups:[]},storeUpdate:true},
@@ -2343,11 +2369,19 @@ $("#googleSignIn").onclick=()=>signInWithProvider("google",$("#welcomeLegalConse
 $("#profileGoogleSignIn").onclick=()=>signInWithProvider("google",$("#profileLegalConsent"));$("#profileFacebookSignIn").onclick=()=>signInWithProvider("facebook",$("#profileLegalConsent"));$("#profileSignOut").onclick=signOutAccount;
 if(firebaseAuth){
  firebaseAuth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch(error=>{console.error("Could not persist the Firebase session.",error);setAccountStatus("Sign-in works, but this browser may ask you to sign in again.")});
+ if(location.protocol==="http:"||location.protocol==="https:")firebaseAuth.getRedirectResult().catch(error=>{
+  try{sessionStorage.removeItem("qr_finish_login_on_return")}catch(storageError){console.warn("Could not clear the pending sign-in state.",storageError)}
+  console.error("Firebase sign-in redirect failed.",error);setAccountStatus(authErrorMessage(error))
+ });
  firebaseAuth.onAuthStateChanged(user=>{
   authUser=user;updateAccountUI();updateProfileUI();updateEnvCard();if($("#store").classList.contains("on"))store();
+  let finishWelcomeSignIn=false;
+  try{finishWelcomeSignIn=!!user&&sessionStorage.getItem("qr_finish_login_on_return")==="1";if(finishWelcomeSignIn)sessionStorage.removeItem("qr_finish_login_on_return")}
+  catch(error){console.warn("Could not read the pending sign-in state.",error)}
   if(user&&legalConsentGranted){setPlayPath("account","Signed in · Player ID: "+publicPlayerId(user));if(navigator.onLine)syncPlayerRecord().catch(error=>{console.error("Could not sync the signed-in player.",error);setAccountStatus("Signed in · profile sync failed. Check Firestore setup and rules. Player ID: "+publicPlayerId(user))})}
   else if(user&&!legalConsentGranted){if(!playPath)setAccountStatus("Review and accept the Terms of Service and Privacy Policy before syncing your account.");}
   else if(playPath==="account")setPlayPath("","Sign in online or continue in this browser.");
+  if(finishWelcomeSignIn&&legalConsentGranted){welcomeGate.classList.add("dismissed");welcomeGate.setAttribute("aria-hidden","true");$("#quickRushStart").focus()}
  });
 }else{updateAccountUI();setAccountStatus("Firebase could not start: "+(firebaseInitError||"SDK unavailable."))}
 addEventListener("online",()=>{updateEnvCard();if($("#store").classList.contains("on"))store();if(authUser)syncPlayerRecord().catch(error=>{console.error("Could not sync player after reconnecting.",error);setAccountStatus("Online sync failed. Check Firestore setup and rules.")});if($("#lb").classList.contains("on"))lbShow()});
@@ -2355,7 +2389,7 @@ addEventListener("offline",()=>{updateEnvCard();if($("#store").classList.contain
 window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();deferredInstallPrompt=event;$("#installStatus").textContent="Quiz Rush is ready to install for offline play."});
 window.addEventListener("appinstalled",()=>{deferredInstallPrompt=null;installOption.querySelector("b").textContent="Quiz Rush is installed";installOption.querySelector("small").textContent="Offline game files are ready";setPlayPath("installed","Quiz Rush is installed and ready for offline play.")});
 if("serviceWorker" in navigator&&window.isSecureContext)navigator.serviceWorker.register("./sw.js").then(()=>{console.info("Quiz Rush offline support is ready.")}).catch(error=>{console.error("Quiz Rush offline support could not be registered.",error);$("#installStatus").textContent="Offline support could not be prepared. You can still continue in this browser."});
-window.setTimeout(()=>{introSplash.classList.add("dismissed");introSplash.setAttribute("aria-hidden","true");welcomeGate.setAttribute("aria-hidden","false")},1800);
+window.setTimeout(()=>{introSplash.classList.add("dismissed");introSplash.setAttribute("aria-hidden","true");if(!welcomeGate.classList.contains("dismissed"))welcomeGate.setAttribute("aria-hidden","false")},1800);
 initThree();applyEnv(SV.environment);cur();updateProfileUI();updateEnvCard();updateRewardShortcuts();
 </script>
 </body>

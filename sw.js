@@ -1,4 +1,4 @@
-const CACHE_NAME = "quiz-rush-shell-v35";
+const CACHE_NAME = "quiz-rush-shell-v37";
 const APP_SHELL = [
   "./index.html",
   "./Quiz_Rush.html",
@@ -15,7 +15,8 @@ const APP_SHELL = [
   "./vendor/firebase-firestore-compat.js",
   "./icons/quick-rush-192.svg",
   "./icons/quick-rush-512.svg",
-  "./icons/quick-rush-logo.svg"
+  "./icons/quick-rush-logo.svg",
+  "./icons/quick-rush-share.png"
 ];
 
 self.addEventListener("install", event => {
