@@ -1,6 +1,6 @@
 {
-  "name": "Quick Rush - Campus Runner",
-  "short_name": "Quick Rush",
+  "name": "Quiz Rush - Campus Runner",
+  "short_name": "Quiz Rush",
   "description": "A cute school-themed runner and learning game.",
   "start_url": "./Quiz_Rush.html",
   "scope": "./",

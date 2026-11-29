@@ -1,10 +1,18 @@
-const CACHE_NAME = "quick-rush-shell-v1";
+const CACHE_NAME = "quiz-rush-shell-v35";
 const APP_SHELL = [
+  "./index.html",
   "./Quiz_Rush.html",
+  "./privacy.html",
+  "./terms.html",
   "./manifest.webmanifest",
+  "./firebase-config.js",
+  "./vendor/FIREBASE-LICENSE.txt",
   "./vendor/three.min.js",
   "./vendor/pdf.min.js",
   "./vendor/pdf.worker.min.js",
+  "./vendor/firebase-app-compat.js",
+  "./vendor/firebase-auth-compat.js",
+  "./vendor/firebase-firestore-compat.js",
   "./icons/quick-rush-192.svg",
   "./icons/quick-rush-512.svg",
   "./icons/quick-rush-logo.svg"
@@ -36,11 +44,13 @@ self.addEventListener("fetch", event => {
         .then(response => {
           if (response.ok) {
             const copy = response.clone();
-            caches.open(CACHE_NAME).then(cache => cache.put("./Quiz_Rush.html", copy));
+            const url = new URL(request.url);
+            const key = url.pathname.endsWith("/") ? new URL("index.html", url).href : request.url;
+            caches.open(CACHE_NAME).then(cache => cache.put(key, copy));
           }
           return response;
         })
-        .catch(() => caches.match("./Quiz_Rush.html"))
+        .catch(() => caches.match(request).then(cached => cached || caches.match("./Quiz_Rush.html")))
     );
     return;
   }
