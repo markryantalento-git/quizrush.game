@@ -15,7 +15,7 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Quiz Rush school-runner logo">
+<meta property="og:image:alt" content="Quiz Rush logo with Belle holding an apple and Tatupe holding the letter A">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Quiz Rush — Learn · Run · Shine">
 <meta name="twitter:description" content="Run, learn, and shine in a cute school-themed runner game.">
@@ -781,10 +781,16 @@ button:active{animation:button-squish .2s ease-out}
 #store .sheet{flex:1;min-height:0;overflow:hidden;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));border-radius:24px 24px 0 0}
 #store .wrap{width:100%;height:100%;min-height:0;display:flex;flex-direction:column}
 #store .wrap>p{flex:0 0 auto;margin:0 0 5px!important;font-size:12px!important;line-height:1.2}
+#studentPovControls{display:flex;flex:0 0 auto;align-items:center;gap:8px;margin:0 0 5px;color:#496783;font:700 11px/1.1 Fredoka,Nunito,sans-serif}
+#studentPovControls[hidden]{display:none}
+#studentPovControls>span{flex:0 0 auto}
+#studentPovControls [role=group]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;flex:1}
+#studentPovControls button{min-width:0;padding:5px 3px;border:1px solid #c8dce6;border-radius:9px;background:linear-gradient(145deg,#fff,#eaf6fa);color:#4b6176;font:700 10px/1.1 Fredoka,Nunito,sans-serif;white-space:nowrap}
+#studentPovControls button[aria-pressed=true]{border-color:#e4a948;background:linear-gradient(145deg,#ffe28c,#ffbd69);color:#704728;box-shadow:0 2px 0 #d69a49}
 #store #sm{flex:0 0 auto;min-height:18px;font-size:11px}
 #store #sl{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;padding:2px 4px 10px;scrollbar-width:thin}
 #store #stm{flex:0 0 auto;width:100%;margin-top:5px}
-@media(max-width:420px){.achievement-popup{width:96vw;max-height:90dvh;padding:13px 11px}.award-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.award-slot{min-height:68px}.award-drawer-nav{grid-template-columns:34px minmax(0,1fr) 34px;gap:5px;padding:5px}.award-drawer-nav button{width:32px;height:32px;font-size:18px}.graduation-card{width:min(96vw,390px);max-height:88dvh;padding:14px 11px}.graduation-stage{min-height:148px;margin:8px -3px;padding:20px 3px 15px;gap:2px}.graduation-student img{width:var(--graduate-photo-width,42px);height:var(--graduate-photo-height,53px)}.graduate-award{font-size:8px;padding:2px 4px}.graduation-student-name{font-size:8px}.classroom-card{gap:7px;padding:8px}.classroom-card .em{width:38px;flex-basis:38px;font-size:27px!important}.classroom-card button{min-width:88px;padding:7px 5px;font-size:10px}}
+@media(max-width:420px){#studentPovControls{gap:5px;font-size:10px}#studentPovControls [role=group]{gap:3px}#studentPovControls button{padding:5px 2px;font-size:9px}.achievement-popup{width:96vw;max-height:90dvh;padding:13px 11px}.award-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.award-slot{min-height:68px}.award-drawer-nav{grid-template-columns:34px minmax(0,1fr) 34px;gap:5px;padding:5px}.award-drawer-nav button{width:32px;height:32px;font-size:18px}.graduation-card{width:min(96vw,390px);max-height:88dvh;padding:14px 11px}.graduation-stage{min-height:148px;margin:8px -3px;padding:20px 3px 15px;gap:2px}.graduation-student img{width:var(--graduate-photo-width,42px);height:var(--graduate-photo-height,53px)}.graduate-award{font-size:8px;padding:2px 4px}.graduation-student-name{font-size:8px}.classroom-card{gap:7px;padding:8px}.classroom-card .em{width:38px;flex-basis:38px;font-size:27px!important}.classroom-card button{min-width:88px;padding:7px 5px;font-size:10px}}
 @media(max-height:650px){#store .stage{flex-basis:190px;height:190px;min-height:190px}.graduation-card{max-height:92dvh}}
 .profile-edit-preview{width:76px;height:76px;margin:0 auto 8px;border:4px solid #fff;border-radius:50%;overflow:hidden;background:linear-gradient(145deg,#e1f8ff,#b8e4ed);box-shadow:0 5px 0 #9fc7d4}
 .profile-edit-preview img{width:100%;height:100%;object-fit:cover}
@@ -823,6 +829,20 @@ button:active{animation:button-squish .2s ease-out}
 .reward-ticket b{color:#405977}
 .reward-ticket small{margin-top:3px;color:#72869a;font-weight:800}
 .reward-status{margin:8px 0;color:#658095;font-size:12px;font-weight:800}
+.holiday-event-card{position:relative;overflow:hidden;margin:12px 0;padding:14px;border:2px solid #fff3cc;border-radius:20px;background:radial-gradient(circle at 92% 8%,rgba(255,255,255,.55) 0 3px,transparent 4px),linear-gradient(145deg,#fff1ed,#e9fff7 58%,#fff5d8);box-shadow:0 5px 0 #b8d7ce,0 0 0 2px #c34a59;text-align:left}
+.holiday-event-card[hidden]{display:none}
+.holiday-event-garland{margin:-4px 0 8px;color:#bc4351;font-size:13px;font-weight:1000;letter-spacing:7px;text-align:center}
+.holiday-event-heading{display:flex;align-items:center;gap:10px}
+.holiday-event-heading>span{width:44px;height:44px;display:grid;place-items:center;flex:0 0 44px;border-radius:15px;background:linear-gradient(145deg,#d9f3dd,#fff);box-shadow:0 3px 0 #a9d0b1;font:25px/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif}
+.holiday-event-heading h3{margin:0;color:#a6384a;font:700 18px Fredoka,Nunito,sans-serif}
+.holiday-event-heading p{margin:3px 0 0;color:#52745f;font-size:10px;font-weight:900}
+.holiday-reward-row{display:flex;align-items:center;justify-content:center;gap:7px;margin:12px 0 8px;padding:10px 6px;border:1px solid rgba(255,255,255,.9);border-radius:14px;background:rgba(255,255,255,.72);color:#345b4f;font-size:13px}
+.holiday-reward-row span{font-size:17px}
+.holiday-event-time{margin:6px 0;color:#725b57;font-size:10px;font-weight:900;text-align:center}
+.holiday-event-status{margin:5px 0;color:#a6384a;font-size:11px;font-weight:900;text-align:center}
+.holiday-claim{border-color:#fff!important;background:linear-gradient(145deg,#d84958,#a92c46)!important;box-shadow:0 4px 0 #76283b!important;color:#fff!important}
+.holiday-claim:disabled{opacity:.62;filter:saturate(.6)}
+.holiday-event-snow{margin:7px 0 -7px;color:#5a9da0;font-size:12px;text-align:center}
 .daily-mission-list{display:grid;gap:9px;max-height:min(46vh,350px);overflow-y:auto;overscroll-behavior:contain;padding:2px 4px 8px;text-align:left}
 .daily-mission-card{display:grid;grid-template-columns:38px minmax(0,1fr) auto;align-items:center;gap:4px 8px;padding:10px;border:2px solid #fff;border-radius:16px;background:linear-gradient(145deg,#f3fcff,#fff8e4);box-shadow:0 3px 0 #c4dce1}
 .daily-mission-icon{grid-column:1;grid-row:1/3;width:36px;height:36px;display:grid;place-items:center;border-radius:12px;background:#fff2c6;box-shadow:0 3px 0 #e7c56e;font:20px/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif}
@@ -837,6 +857,8 @@ button:active{animation:button-squish .2s ease-out}
 @keyframes mission-pulse{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-9deg) scale(1.08)}50%{transform:rotate(0) scale(1)}75%{transform:rotate(9deg) scale(1.08)}}
 @keyframes wheel-wiggle{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
 .reward-shortcut[data-kind="gift"] .reward-emoji{transform-origin:50% 70%;animation:gift-rattle 2.8s ease-in-out infinite}
+.reward-shortcut[data-kind="gift"].holiday-ready{border-color:#fff1b8;background:linear-gradient(145deg,#fff1ed,#daefe1);box-shadow:0 4px 0 #b63c50,0 0 0 2px #fff}
+.reward-shortcut[data-kind="gift"].holiday-ready small{color:#a6384a}
 .reward-shortcut[data-kind="missions"] .reward-emoji{transform-origin:50% 50%;animation:mission-pulse 2.4s ease-in-out infinite}
 .reward-shortcut[data-kind="wheel"] .reward-emoji{transform-origin:50% 55%;animation:wheel-wiggle 2.3s ease-in-out infinite}
 @media(max-width:420px){.reward-shortcuts{left:8px;top:calc(58px + env(safe-area-inset-top,0px))}.reward-shortcut{width:42px;height:46px}}
@@ -952,9 +974,9 @@ button:active{animation:button-squish .2s ease-out}
 .copyright-credit p+p{margin-top:3px;font-size:9px}
 .welcome-card .copyright-credit{margin-top:9px;padding-top:7px}
 @media(prefers-reduced-motion:reduce){#introSplash,.intro-card,.intro-icons span,.intro-progress span{animation:none!important;transition:none!important}.intro-progress span{width:100%}}
-.welcome-gate{position:fixed;z-index:45;inset:0;display:grid;place-items:center;overflow-y:auto;overscroll-behavior:contain;padding:22px;background:radial-gradient(circle at 12% 16%,rgba(255,255,255,.82) 0 7%,transparent 7.5%),radial-gradient(circle at 88% 82%,rgba(255,255,255,.6) 0 9%,transparent 9.5%),linear-gradient(155deg,#a4e8f3,#c7f1df 55%,#fff0c4);opacity:1;visibility:visible;transition:opacity .28s ease,visibility .28s ease}
+.welcome-gate{position:fixed;z-index:45;inset:0;height:100vh;height:100dvh;display:grid;place-items:center;overflow-y:auto;overscroll-behavior:contain;padding:max(12px,env(safe-area-inset-top,0px)) 12px max(12px,env(safe-area-inset-bottom,0px));background:radial-gradient(circle at 12% 16%,rgba(255,255,255,.82) 0 7%,transparent 7.5%),radial-gradient(circle at 88% 82%,rgba(255,255,255,.6) 0 9%,transparent 9.5%),linear-gradient(155deg,#a4e8f3,#c7f1df 55%,#fff0c4);opacity:1;visibility:visible;transition:opacity .28s ease,visibility .28s ease}
 .welcome-gate.dismissed{opacity:0;visibility:hidden;pointer-events:none}
-.welcome-card{width:min(92vw,390px);max-height:calc(100vh - 32px);overflow-y:auto;padding:21px 19px 18px;border:3px solid #fff;border-radius:28px;background:linear-gradient(155deg,rgba(255,255,255,.97),rgba(255,247,218,.97));box-shadow:0 8px 0 #d9b8cb,0 18px 38px rgba(64,101,132,.22),inset 0 3px 0 #fff;text-align:center}
+.welcome-card{width:min(100%,390px);max-height:calc(100vh - 24px);max-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 24px);overflow-y:auto;overscroll-behavior:contain;padding:21px 19px 18px;border:3px solid #fff;border-radius:28px;background:linear-gradient(155deg,rgba(255,255,255,.97),rgba(255,247,218,.97));box-shadow:0 8px 0 #d9b8cb,0 18px 38px rgba(64,101,132,.22),inset 0 3px 0 #fff;text-align:center}
 .welcome-mark{width:55px;height:55px;margin:0 auto 8px;display:grid;place-items:center;border:2px solid #fff;border-radius:18px;background:linear-gradient(145deg,#fff1ad,#ffd36c);box-shadow:0 4px 0 #d8a24a,inset 0 2px 0 #fff;font:29px/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif}
 .welcome-card h2{margin:0;color:#685878;font:700 25px/1.1 Fredoka,Nunito,sans-serif}
 .welcome-card>p{margin:7px 0 12px;color:#77879a;font-size:12px;line-height:1.4;font-weight:800}
@@ -967,7 +989,7 @@ button:active{animation:button-squish .2s ease-out}
 .entry-separator::before,.entry-separator::after{content:"";height:1px;flex:1;background:#e2e8e9}
 .auth-form{display:grid;gap:8px;margin:8px 0;text-align:left}
 .auth-form label{display:block;color:#536c83;font-size:11px;font-weight:900}
-.auth-form input{width:100%;margin-top:4px;padding:10px 11px;border:2px solid #cce4ed;border-radius:12px;background:#fff;color:#344c68;font:700 13px Nunito,Arial,sans-serif}
+.auth-form input{width:100%;min-height:44px;margin-top:4px;padding:10px 11px;border:2px solid #cce4ed;border-radius:12px;background:#fff;color:#344c68;font:700 16px Nunito,Arial,sans-serif}
 .auth-form input:focus{outline:2px solid #72cdb8;outline-offset:1px}
 .auth-form button{width:100%;min-height:42px;margin-top:2px}
 .auth-form button:disabled{opacity:.52;filter:saturate(.55);cursor:not-allowed}
@@ -1129,7 +1151,7 @@ body.classroom-preview #store .stage h1{display:none}
       <div class="profile-stats" id="profileStats">0 PTS · 0 STARS</div></div>
     </button>
     <div class="reward-shortcuts" aria-label="Free rewards">
-      <button class="reward-shortcut" id="weeklyGiftOpen" data-kind="gift" aria-label="Open weekly gift" aria-haspopup="dialog"><span class="reward-emoji" aria-hidden="true">🎁</span><small>WEEKLY</small></button>
+      <button class="reward-shortcut" id="weeklyGiftOpen" data-kind="gift" aria-label="Open free and weekly gifts" aria-haspopup="dialog"><span class="reward-emoji" aria-hidden="true">🎁</span><small>GIFTS</small></button>
       <button class="reward-shortcut" id="missionOpen" data-kind="missions" aria-label="Open daily missions" aria-haspopup="dialog"><span class="reward-emoji" aria-hidden="true">🎯</span><small>MISSIONS</small></button>
       <button class="reward-shortcut" id="wheelOpen" data-kind="wheel" aria-label="Open weekly prize spin" aria-haspopup="dialog"><span class="reward-emoji" aria-hidden="true">🎡</span><small>SPIN</small></button>
     </div>
@@ -1191,7 +1213,7 @@ body.classroom-preview #store .stage h1{display:none}
 <div class="screen" id="store">
   <div class="stage"><div class="currency-toolbar"></div><h1>Students &amp; Classrooms</h1><button class="store-dance-trigger" id="storeDanceTrigger" type="button" aria-label="Play student dance animation">✨ Tap to dance</button></div>
   <div class="sheet"><div class="wrap">
-    <p class="mid" style="margin:0 0 8px;font-size:14px;opacity:.85">Preview students, explore classrooms, and try accessories before buying.</p><div class="row" id="tabs"></div><div id="sm" aria-live="polite"></div><div id="sl"></div>
+    <p class="mid" style="margin:0 0 8px;font-size:14px;opacity:.85">Preview students, explore classrooms, and try accessories before buying.</p><div id="studentPovControls" aria-label="Student camera views" hidden><span>Student view</span><div role="group" aria-label="Choose student camera view"><button type="button" data-student-pov="full" aria-pressed="true">Full body</button><button type="button" data-student-pov="face" aria-pressed="false">Face</button><button type="button" data-student-pov="body" aria-pressed="false">Body</button><button type="button" data-student-pov="feet" aria-pressed="false">Feet</button></div></div><div class="row" id="tabs"></div><div id="sm" aria-live="polite"></div><div id="sl"></div>
     <button class="big alt" id="stm">← Back</button>
   </div></div>
 </div>
@@ -1375,7 +1397,16 @@ body.classroom-preview #store .stage h1{display:none}
   <section class="ui-popup reward-popup">
     <button class="popup-close" data-close-modal aria-label="Close weekly gift">×</button>
     <div class="reward-popup-icon" aria-hidden="true">🎁</div>
-    <h2 id="weeklyGiftTitle">Weekly campus gift</h2><p class="popup-lead">A fresh little surprise every week!</p>
+    <h2 id="weeklyGiftTitle">Free &amp; Weekly Gifts</h2><p class="popup-lead">Weekly surprises and special gifts for signed-in students!</p>
+    <section class="holiday-event-card" id="ninongGiftEvent" aria-labelledby="ninongGiftTitle" hidden>
+      <div class="holiday-event-garland" aria-hidden="true">✦ ❄ ✦ ❄ ✦</div>
+      <div class="holiday-event-heading"><span aria-hidden="true">🎄</span><div><h3 id="ninongGiftTitle">Maagang Pamasko ni Ninong</h3><p>One special Christmas gift for every signed-in player</p></div></div>
+      <div class="holiday-reward-row"><span aria-hidden="true">🎁</span><b>1,000 coins</b><span aria-hidden="true">⭐</span><b>50 medals</b></div>
+      <p class="holiday-event-time">December 1, 2026 · 4:00–5:00 PM Philippine Time (UTC+8)</p>
+      <p class="holiday-event-status" id="ninongGiftStatus" aria-live="polite"></p>
+      <button class="big holiday-claim" id="ninongGiftClaim" type="button">Claim Christmas gift</button>
+      <div class="holiday-event-snow" aria-hidden="true">❄　✦　❄</div>
+    </section>
     <div class="reward-ticket"><span id="weeklyGiftItemIcon" aria-hidden="true">🎒</span><span><b id="weeklyGiftItemName">Free accessory</b><small id="weeklyGiftDetails">+120 coins</small></span></div>
     <p class="reward-status" id="weeklyGiftStatus"></p>
     <button class="big" id="weeklyGiftClaim">Claim weekly gift</button>
@@ -1462,7 +1493,7 @@ body.classroom-preview #store .stage h1{display:none}
     <p class="popup-lead">Choose a grade and the subject, strand, or college program you want to practice.</p>
     <label class="quickrun-field" for="quickRunGrade">Grade level / program year<select id="quickRunGrade"></select></label>
     <label class="quickrun-field" for="quickRunCourse">Subject / strand / program<select id="quickRunCourse"></select></label>
-    <p class="quickrun-hint">The run is endless and finishes only when your hearts run out. Questions begin at your chosen level and become more challenging as you progress.</p>
+    <p class="quickrun-hint">The run is endless and finishes only when your hearts run out. Each grade/course has a 1,000-question variation pool. Questions begin at your chosen level and become more challenging as you progress.</p>
     <p class="quickrun-best" id="quickRunSetupBest" aria-live="polite"></p>
     <button class="big" id="quickRunStartConfirmed" type="button">▶ Start endless Quick Run</button>
   </section>
@@ -1615,16 +1646,18 @@ const CH=[
 {id:"gold",e:"TR",n:"Troy",b:0xffca28,h:0xffdf40,k:0xffffb3,f:"robot",m:20,rarity:"ELITE"},
 {id:"tiger",e:"TA",n:"Tali",b:0xff9d24,h:0xffbd3d,k:0xfff0a8,f:"tiger",p:500},
 {id:"frog",e:"FR",n:"Froggy",b:0x16c997,h:0x62e6a4,k:0xc2ffe1,f:"frog",p:550},
-{id:"bellaty",e:"🦫",n:"Bellaty",b:0x9a542d,h:0xc77b3f,k:0xffd49a,f:"beaver",m:25,rarity:"RARE"},
-{id:"tatupe",e:"🐻",n:"Tatupe",b:0x9a542d,h:0xc9864b,k:0xffe6c6,f:"bear",m:23,rarity:"RARE"},
+{id:"bellaty",e:"🦫",n:"Belle",gender:"female",b:0x9a542d,h:0xc77b3f,k:0xffd49a,f:"beaver",m:40,rarity:"RARE",blurb:"A beaver student in a light-blue school uniform, navy skirt, white socks, black shoes, and long twin pigtails."},
+{id:"tatupe",e:"🐻",n:"Tatupe",b:0x795130,h:0x80583c,k:0xf5f2ed,l:0x70472d,f:"bear",m:40,rarity:"RARE",blurb:"A human-faced student in a brown bear hood with a backward black cap, white T-shirt, brown trousers, and detailed black shoes."},
 {id:"pippa",e:"🦉",n:"Pippa",b:0x7955b8,h:0x9670d2,k:0xf8dba4,f:"owl",m:16,rarity:"LEGENDARY",blurb:"Moonlit owl scholar with layered feather cape, teal satchel, and golden star clasp."},
 {id:"mallow",e:"🫧",n:"Mallow",b:0x48bcae,h:0xff9fbd,k:0xffd4e4,f:"axolotl",m:18,rarity:"LEGENDARY",blurb:"Aqua axolotl space explorer with coral gills and a star-powered suit."},
 {id:"solara",e:"🦁",n:"Solara",b:0xe98b36,h:0xffc34f,k:0xffe7a8,f:"lion",m:18,rarity:"LEGENDARY",blurb:"Sunny lion cub captain with a sculpted golden mane, varsity jacket, and comet tail."},
 {id:"tiko",e:"🤖",n:"Tiko",b:0x2d9eaa,h:0x45c0c5,k:0xffcf70,f:"starbot",m:22,rarity:"LEGENDARY",blurb:"A one-of-a-kind teal starbot with a silver antenna crest, side thrusters, and a glowing compass core."},
 {id:"dexter",e:"🐵",n:"Dexter",b:0x9a633d,h:0xb7794d,k:0xffd79c,f:"monkey",p:650,blurb:"A playful little boy in a soft monkey costume with round ears and a curled tail."},
-{id:"mico",e:"🐯",n:"Mico",b:0xf2f5f8,h:0xffffff,k:0xd9ecff,l:0xc9d2dc,f:"tiger",m:30,rarity:"LEGENDARY",blurb:"A legendary white tiger cub student with silver stripes and a soft, glowing aura."},
-{id:"miley",e:"🐰",n:"Miley",b:0x24232b,h:0x24232b,k:0xffdce7,l:0x292831,f:"miley",m:32,rarity:"LEGENDARY",blurb:"A cheerful, mischievous bunny student in a midnight hood with rose-pink stars and a velvet cape."},
-{id:"navi",e:"🪽",n:"Navi",b:0x32b8c2,h:0x65d4cf,k:0xffd778,l:0x277c91,f:"navi",m:32,rarity:"LEGENDARY",blurb:"An original sky-manta explorer in a teal flight suit, with a compass badge, finned hood, and a little star-map pack."}];
+{id:"mico",e:"🐯",n:"Mico",b:0xf2f5f8,h:0xffffff,k:0xd9ecff,l:0xc9d2dc,f:"tiger",m:35,rarity:"LEGENDARY",blurb:"A legendary white tiger cub student with silver stripes and a soft, glowing aura."},
+{id:"miley",e:"🐰",n:"Miley",gender:"female",b:0x24232b,h:0x24232b,k:0xffdce7,l:0x292831,f:"miley",m:35,rarity:"LEGENDARY",blurb:"A cheerful, mischievous bunny student in a midnight hood, pleated school skirt, rose-pink stars, and a velvet cape."},
+{id:"navi",e:"🪽",n:"Navi",b:0x32b8c2,h:0x65d4cf,k:0xffd778,l:0x277c91,f:"navi",m:8,rarity:"LEGENDARY",blurb:"An original sky-manta explorer in a teal flight suit, with a compass badge, finned hood, and a little star-map pack."},
+{id:"jazzmin",e:"🐰",n:"Jazzmin",gender:"female",b:0xf28bb8,h:0xffb7d2,k:0xffe6f0,l:0xc85687,f:"jazzmin",m:35,rarity:"LEGENDARY",blurb:"A cheerful bunny student in a pink school outfit and pleated skirt, with a white face, bright eyes, a rosy smile, and a lilac satchel."},
+{id:"kent",e:"🌹",n:"Don Romantico",b:0x292a31,h:0xe49b7e,k:0xe8d8c8,l:0x252630,f:"kent",m:40,rarity:"MYTHICAL",blurb:"A playful student with tousled dark hair, oversized rounded black sunglasses, a warm peach-toned face, a textured khaki and cream sweater with a dark panel, dark trousers, white lace-up sneakers, a rose in hand, and floating 3D sparkles."}];
 const HATS=[
 {id:"cap",e:"🧢",n:"Sunny Cap",d:"A bright sporty cap with a curved brim",p:80},
 {id:"crown",e:"👑",n:"Star Crown",d:"A golden crown with shiny jewel tips",p:250},
@@ -1654,6 +1687,27 @@ const SHSP={
  arts:["🎨","Arts & Design","#c06bd8","Creative arts and design"]
 };
 const SHS_ICON=Object.fromEntries(Object.keys(SHSP).map(k=>[k,SHSP[k][0]]));
+const COLLEGE_UNIFORM_DETAILS={
+ ge:{name:"General Education",shirt:0xf5f0e2,bottom:0x26456d,accent:0xe2b94f,detail:"Cream campus blazer"},
+ bsis:{name:"Information Systems",shirt:0xd9eff0,bottom:0x263b50,accent:0x299e91,detail:"Teal technology polo"},
+ bscs:{name:"Computer Science",shirt:0x263b51,bottom:0x1f2c38,accent:0x4dcab9,detail:"Midnight coding jacket"},
+ bspsych:{name:"Psychology",shirt:0xeadff1,bottom:0x49365d,accent:0xb68ac8,detail:"Lavender blouse with plum trim"},
+ bsa:{name:"Accountancy",shirt:0xf5ecd9,bottom:0x263b32,accent:0xc59b4a,detail:"Ivory business shirt with forest-green vest"},
+ bsed:{name:"Education",shirt:0xe0edf8,bottom:0x25436a,accent:0xe7b64f,detail:"Royal-blue teacher-candidate blazer"},
+ bsn:{name:"Nursing",shirt:0xe5f2eb,bottom:0x356b65,accent:0x69b9a2,detail:"Mint clinical tunic"},
+ bsce:{name:"Civil Engineering",shirt:0xf1e4d5,bottom:0x364b5a,accent:0xe28b43,detail:"Sandstone utility jacket with safety-orange trim"},
+ bsba:{name:"Business Administration",shirt:0xf5e7e9,bottom:0x594454,accent:0xc98d78,detail:"Rosewood business-casual blazer"},
+ bshm:{name:"Hospitality Management",shirt:0xfff0d7,bottom:0x4e2732,accent:0xd5a94d,detail:"Ivory service jacket with burgundy trim"},
+ bscrim:{name:"Criminology",shirt:0xd9e3eb,bottom:0x263747,accent:0xc44a4a,detail:"Structured navy uniform with red piping"},
+ abcomm:{name:"AB Communication",shirt:0xf4e2eb,bottom:0x49364f,accent:0xd27aa1,detail:"Plum creative-media jacket"},
+ bsbio:{name:"Biology",shirt:0xe4f0dc,bottom:0x365243,accent:0x87ae58,detail:"Leaf-green field-study uniform"}
+};
+const UNIFORMS=[
+ {id:"uniform-elementary",name:"Elementary · White & Khaki",e:"📘",grade:"Grades 1–6",shirt:0xffffff,bottom:0x9a7043,accent:0x76512f,detail:"Shared Grades 1–6 uniform · white polo with brown khaki shorts or skirt and neat khaki trim",p:220},
+ {id:"uniform-high",name:"High School · White & Black",e:"🎒",grade:"Grades 7–10",shirt:0xffffff,bottom:0x20232b,accent:0x343b47,detail:"Shared Grades 7–10 uniform · white polo with black pants or skirt and dark piping",p:280},
+ {id:"uniform-senior",name:"Senior High · Ivory & Blue",e:"🎓",grade:"Grades 11–12",shirt:0xe5e1d8,bottom:0x285783,accent:0x1d456b,detail:"Shared Grades 11–12 uniform · deep ivory-white polo with blue pants or skirt and blue trim",p:340},
+ ...Object.keys(COLLEGE_ICON).map(program=>{const style=COLLEGE_UNIFORM_DETAILS[program];return{id:"uniform-college-"+program,name:"College · "+style.name,e:COLLEGE_ICON[program],grade:"College · "+style.name,shirt:style.shirt,bottom:style.bottom,accent:style.accent,detail:style.detail+" · course-specific college uniform",p:420}})
+];
 function subjectMark(key,src){return src===SUBJ||src===SECONDARY_SUBJ?src[key][0]:SHS_ICON[key]||COLLEGE_ICON[key]||"🎓"}
 const BANK={sci:[
 [["What do plants need to grow?","Sunlight and water","Candy","Plastic"],["Which animal gives us milk?","Cow","Snake","Eagle"],["How many legs does an insect have?","6","4","8"],["Ice turns into what when it melts?","Water","Sand","Smoke"]],
@@ -1711,19 +1765,99 @@ function mission(sub,g,level=1){
  return shuf(out)}
 function quickRunQuestionDifficulty(question){const stem=String(question.q||""),words=(stem.match(/\b[\w'-]+\b/g)||[]).length,choices=Array.isArray(question.o)?question.o.join(" "):"";let score=words+Math.floor(stem.length/18)+Math.floor(choices.length/45);if(/analy[sz]e|evaluate|derive|differentiat|integrat|probability|hypothes|interpret|justify|evidence|causation|algorithm|equation|√|²|³|d\/dx|log|∫|π/i.test(stem))score+=8;if(/[=<>±÷×]/.test(stem)||/\d{2,}/.test(stem))score+=3;return score}
 function quickRunCourseForGrade(subject,grade){const available=subjectsForGrade(grade);if(available[subject])return subject;const collegeCourse={math:"bsce",sci:"bsbio",eng:"abcomm",fil:"ge",ap:"ge",ict:"bscs",mapeh:"bsn",esp:"bspsych",he:"bshm",sports:"bsn",arts:"abcomm",stem:"bsce",abm:"bsba",humss:"bspsych",gas:"ge"};const seniorCourse={math:"stem",sci:"stem",eng:"humss",fil:"gas",ap:"humss",ict:"ict",mapeh:"sports",esp:"humss",he:"he",sports:"sports",arts:"arts",bsis:"ict",bscs:"ict",bsbio:"stem",bsa:"abm",bsba:"abm",bspsych:"humss"};const fallback=grade===13?collegeCourse[subject]:grade>=11?seniorCourse[subject]:null;return fallback&&available[fallback]?fallback:Object.keys(available)[0]||"mix"}
-function quickRunQuestionBatch(subject,grade,stage){const step=Math.max(0,Math.floor((stage-1)/5)),targetGrade=Math.min(13,grade+step),course=quickRunCourseForGrade(subject,targetGrade);let pool=mission(course,targetGrade);
- if(targetGrade===13&&Array.isArray(COL[course]))pool=COL[course].map(item=>({q:item[0],a:item[1],o:[item[1],item[2],item[3]]}));
- else if((targetGrade===11||targetGrade===12)&&SHS[course]&&Array.isArray(SHS[course][targetGrade]))pool=SHS[course][targetGrade].map(item=>({q:item[0],a:item[1],o:[item[1],item[2],item[3]]}));
- if(targetGrade===13||targetGrade===12||targetGrade===11){const ranked=pool.slice().sort((a,b)=>quickRunQuestionDifficulty(a)-quickRunQuestionDifficulty(b)),band=Math.min(3,Math.floor((stage-1)/4)),from=Math.floor(ranked.length*band/4),to=Math.max(from+1,Math.floor(ranked.length*(band+1)/4)),start=Math.min(from,Math.max(0,ranked.length-8)),end=Math.min(ranked.length,Math.max(to,start+8));pool=ranked.slice(start,end)}
- return shuf(pool).slice(0,8)}
+const QUICK_RUN_BANK_SIZE=1000;
+const quickRunQuestionPools=new Map(),quickRunQuestionDecks=new Map();
+const QUICK_RUN_MATH_FRAMES=["","Quick calculation: ","Solve this: ","Work out: ","Math check: ","Find the answer: ","Practice problem: ","Calculate: ","Try this: ","What is the result of ","Review question: ","Your challenge: "];
+function quickRunMathQuestion(grade,index){
+ let a,b,answer,wrong,q;
+ if(grade<=2){a=index%50+1;b=Math.floor(index/50)+1;if(index%2){q=(a+b)+" − "+b+" = ?";answer=a}else{q=a+" + "+b+" = ?";answer=a+b}wrong=[answer+1,Math.max(0,answer-1)]}
+ else if(grade<=5){const factorLimit=grade===3?10:grade===4?12:20;a=index%factorLimit+2;b=Math.floor(index/factorLimit)%factorLimit+2;if(index%2){q=(a*b)+" ÷ "+b+" = ?";answer=a}else{q=a+" × "+b+" = ?";answer=a*b}q=QUICK_RUN_MATH_FRAMES[Math.floor(index/(factorLimit*factorLimit))%QUICK_RUN_MATH_FRAMES.length]+q;wrong=[answer+1,Math.max(0,answer-1)]}
+ else if(grade===6){a=(index%20+1)*5;b=(Math.floor(index/20)+2)*10;q=a+"% of "+b+" = ?";answer=a*b/100;wrong=[answer+1,Math.max(0,answer-1)]}
+ else if(grade<=10){a=index%25+2;b=Math.floor(index/25)+1;const c=5+(a*7+b*3)%23;q="Solve: "+a+"x + "+c+" = "+(a*b+c);answer=b;wrong=[answer+1,Math.max(0,answer-1)]}
+ else{
+  const mode=Math.floor(index/250),n=index%250;
+  if(mode===0){a=n%25+1;b=Math.floor(n/25)+2;q="Differentiate f(x) = "+a+"x^"+b+".";answer=(a*b)+"x^"+(b-1);wrong=[a+"x^"+(b-1),(a*b)+"x^"+b]}
+  else if(mode===1){a=n%25+2;b=Math.floor(n/25)+1;const x=(a*3+b*5)%20+1;q="For f(x) = "+a+"x + "+b+", find f("+x+").";answer=a*x+b;wrong=[answer+1,Math.max(0,answer-1)]}
+  else if(mode===2){a=n%20+1;b=Math.floor(n/20)+1;q="A bag has "+a+" red and "+b+" blue counters. What is the probability of choosing red?";answer=a+"/"+(a+b);wrong=[a+"/"+(a+b+1),a+"/"+(a+b-1)]}
+  else{a=n%10+2;b=Math.floor(n/10)+1;q="log base "+a+" of "+a+"^"+b+" = ?";answer=b;wrong=[answer+1,Math.max(0,answer-1)]}
+ }
+ return{q,a:String(answer),o:[String(answer),...wrong.map(String)]}
+}
+function quickRunSourceQuestions(course,grade){
+ const questions=[],allChoices=[];
+ const addItems=items=>{(items||[]).forEach(item=>{if(!Array.isArray(item)||item.length<4)return;const q={q:String(item[0]),a:String(item[1]),o:[String(item[1]),String(item[2]),String(item[3])]};questions.push(q);allChoices.push(...q.o)})};
+ const addBank=key=>{
+  if(!BANK[key])return;
+  const groups=BANK[key],band=grade<=3?0:grade<=6?1:grade<=10?2:3;
+  const nearby=new Set([Math.max(0,band-1),band,Math.min(groups.length-1,band+1)]);
+  groups.forEach((items,index)=>{items.forEach(item=>allChoices.push(...item.slice(1).map(String)));if(nearby.has(index))addItems(items)})
+ };
+ if(grade===13&&Array.isArray(COL[course]))addItems(COL[course]);
+ else if((grade===11||grade===12)&&SHS[course]&&Array.isArray(SHS[course][grade]))addItems(SHS[course][grade]);
+ else if(grade>=7&&grade<=10){
+  if(course==="mix"){["sci","eng","fil","ap","ict","mapeh","esp"].forEach(addBank);questions.push(...Array.from({length:32},(_,index)=>quickRunMathQuestion(grade,index)))}
+  else if(SECONDARY_BANK[course])addItems(SECONDARY_BANK[course]);
+  else addBank(course);
+ }else if(course==="mix"){["sci","eng","fil","ap"].forEach(addBank);questions.push(...Array.from({length:32},(_,index)=>quickRunMathQuestion(grade,index)))}
+ else addBank(course);
+ if(!questions.length)questions.push(...mission(course,grade));
+ return{questions,choices:[...new Set(allChoices.concat(questions.flatMap(question=>question.o)))]}
+}
+function quickRunQuestionBank(course,grade){
+ const key=String(grade)+"|"+course,cached=quickRunQuestionPools.get(key);
+ if(cached){quickRunQuestionPools.delete(key);quickRunQuestionPools.set(key,cached);return cached}
+ let bank;
+ if(course==="math")bank=Array.from({length:QUICK_RUN_BANK_SIZE},(_,index)=>quickRunMathQuestion(grade,index));
+ else{
+  const source=quickRunSourceQuestions(course,grade),choices=source.choices.filter(choice=>choice!==""),prompts=[
+   question=>question,
+   question=>"Choose the best answer: "+question,
+   question=>"Select the correct response: "+question,
+   question=>"Quick review: "+question,
+   question=>"Knowledge check: "+question,
+   question=>"Read carefully and answer: "+question,
+   question=>"For this practice question: "+question,
+   question=>"Which option answers this correctly? "+question,
+   question=>"Test your understanding: "+question,
+   question=>"Review this topic: "+question
+  ];
+  if(!source.questions.length||choices.length<3)throw new Error("The Quick Run question bank is missing enough curriculum content for "+course+" at grade "+grade+".");
+  bank=[];const seen=new Set(),perQuestion=Math.ceil(QUICK_RUN_BANK_SIZE/source.questions.length);
+  source.questions.forEach((question,questionIndex)=>{
+   const distractors=[...new Set(choices.filter(choice=>choice!==question.a))].slice(0,24),pairs=[];
+   for(let first=0;first<distractors.length;first++)for(let second=first+1;second<distractors.length;second++)pairs.push([distractors[first],distractors[second]]);
+   for(let variant=0;variant<perQuestion&&bank.length<QUICK_RUN_BANK_SIZE;variant++){
+    const pair=pairs[(Math.floor(variant/prompts.length)+questionIndex*17)%pairs.length],prompt=prompts[variant%prompts.length](question.q),signature=prompt+"\u0000"+question.a+"\u0000"+pair.join("\u0000");
+    if(seen.has(signature))continue;
+    seen.add(signature);bank.push({q:prompt,a:question.a,o:[question.a,pair[0],pair[1]]})
+   }
+  });
+  if(bank.length<QUICK_RUN_BANK_SIZE)throw new Error("The Quick Run question bank for "+course+" at grade "+grade+" generated only "+bank.length+" of "+QUICK_RUN_BANK_SIZE+" required questions.");
+ }
+ if(quickRunQuestionPools.size>=24)quickRunQuestionPools.delete(quickRunQuestionPools.keys().next().value);
+ quickRunQuestionPools.set(key,bank);return bank
+}
+function resetQuickRunQuestionDeck(){quickRunQuestionDecks.clear()}
+function quickRunQuestionBatch(subject,grade,stage){
+ const step=Math.max(0,Math.floor((stage-1)/5)),targetGrade=Math.min(13,grade+step),course=quickRunCourseForGrade(subject,targetGrade);
+ let pool=quickRunQuestionBank(course,targetGrade),difficultyBand=0;
+ if(targetGrade>=11){const ranked=pool.slice().sort((a,b)=>quickRunQuestionDifficulty(a)-quickRunQuestionDifficulty(b));difficultyBand=Math.min(3,Math.floor((stage-1)/4));const from=Math.floor(ranked.length*difficultyBand/4),to=Math.max(from+1,Math.floor(ranked.length*(difficultyBand+1)/4));pool=ranked.slice(from,to)}
+ const key=String(targetGrade)+"|"+course+"|"+difficultyBand;let deck=quickRunQuestionDecks.get(key);
+ if(!deck||deck.length<8){deck=shuf(pool.slice());quickRunQuestionDecks.set(key,deck)}
+ return deck.splice(0,8)
+}
 /* ---- save data ---- */
 const ENV_COUNT=16;
-let SV={coins:100,medals:0,own:["pusa","kuneho","dino"],hats:[],hat:"",ch:"pusa",profileCh:"",inv:{sh:1,fr:1,x2:1},qp:{},qpDone:{},diplomas:[],courseStudents:{},awardsSeen:[],storeReadVersion:"",reviewerFreeOpens:0,reviewerDailyCredits:0,reviewerNextFreeAt:0,quickRunBest:{},totalPoints:0,totalRuns:0,ownedEnv:[0],environment:0,ownedClassrooms:["starter"],classroom:"starter",wheelWeek:"",wheelFreeUsed:0,releaseReadVersion:"",homeTourCompleted:false,storyProgress:{grade1Complete:false,quizBeeAwards:{}}};
+let SV={coins:100,medals:0,own:["pusa","kuneho","dino"],hats:[],hat:"",uniforms:[],uniform:"",ch:"pusa",profileCh:"",inv:{sh:1,fr:1,x2:1},qp:{},qpDone:{},diplomas:[],courseStudents:{},awardsSeen:[],storeReadVersion:"",reviewerFreeOpens:0,reviewerDailyCredits:0,reviewerNextFreeAt:0,quickRunBest:{},totalPoints:0,totalRuns:0,ownedEnv:[0],environment:0,ownedClassrooms:["starter"],classroom:"starter",wheelWeek:"",wheelFreeUsed:0,ninongGiftClaim:"",releaseReadVersion:"",homeTourCompleted:false,storyProgress:{grade1Complete:false,quizBeeAwards:{}}};
 try{const x=JSON.parse(localStorage.getItem("qr_sv")||"null");if(x)SV=Object.assign(SV,x)}catch(e){}
+if(typeof SV.ninongGiftClaim!=="string")SV.ninongGiftClaim="";
 SV.totalPoints=Number(SV.totalPoints)||0;SV.totalRuns=Number(SV.totalRuns)||0;
 SV.coins=Math.max(0,Number(SV.coins)||0);SV.medals=Math.max(0,Number(SV.medals)||0);
 if(!Array.isArray(SV.own))SV.own=["pusa","kuneho","dino"];
 if(!Array.isArray(SV.hats))SV.hats=[];
+if(!Array.isArray(SV.uniforms))SV.uniforms=[];
+SV.uniforms=Array.from(new Set(SV.uniforms.filter(id=>typeof id==="string"&&UNIFORMS.some(uniform=>uniform.id===id))));
+if(typeof SV.uniform!=="string"||!SV.uniforms.includes(SV.uniform))SV.uniform="";
 if(!SV.qp||typeof SV.qp!=="object")SV.qp={};
 if(!SV.quickRunBest||typeof SV.quickRunBest!=="object"||Array.isArray(SV.quickRunBest))SV.quickRunBest={};
 Object.keys(SV.quickRunBest).forEach(grade=>{const score=Number(SV.quickRunBest[grade]);if(!Number.isFinite(score)||score<0)delete SV.quickRunBest[grade];else SV.quickRunBest[grade]=Math.floor(score)});
@@ -1904,10 +2038,63 @@ const WHEEL_SEGMENTS=[
  {kind:"medals",amount:2},{kind:"coins",amount:25},{kind:"miss"},{kind:"miss"}
 ];
 const WHEEL_COLORS={miss:"#ff9b9b",coins:"#ffd36b",medals:"#d7b4ee",mystery:"#ff9db7"};
-const GAME_VERSION="1.7.10";
+const NINONG_GIFT_EVENT_ID="ninong-pamasko-2026";
+const NINONG_GIFT_START=Date.parse("2026-12-01T16:00:00+08:00");
+const NINONG_GIFT_END=Date.parse("2026-12-01T17:00:00+08:00");
+const GAME_VERSION="1.7.33";
 document.querySelectorAll("[data-game-version]").forEach(node=>{node.textContent=GAME_VERSION});
 const GAME_RELEASES=[
-{version:GAME_VERSION,date:"November 30, 2026",title:"Play Story Coming Soon",intro:"Play Story is temporarily unavailable while the complete story adventure is being prepared.",highlights:[
+{version:GAME_VERSION,date:"December 1, 2026",title:"School Uniforms & Maagang Pamasko",intro:"School-stage uniforms now use the requested colors and a better-fitting silhouette. A one-hour Christmas gift event is scheduled for Philippine Time.",highlights:[
+ {icon:"📘",title:"Updated school-stage uniforms",detail:"Elementary: white polo and brown khaki bottoms. High School: white polo and black bottoms. Senior High: deep ivory-white polo and blue bottoms. Female students wear skirts, male students wear pants, and college uniforms remain tailored by course."},
+ {icon:"🧵",title:"Better-fitting clothes",detail:"Uniform shirts, sleeves, trim, and badges now sit farther over the student models to reduce skin showing through the clothing."},
+ {icon:"🐻",title:"Tatupe's blue trousers and badge",detail:"Tatupe now wears dark-blue trousers and a yellow chest emblem with a dark-blue edge."},
+ {icon:"🎄",title:"Maagang Pamasko ni Ninong",detail:"Signed-in players can claim +1,000 coins and +50 medals from the Free & Weekly Gifts box on December 1, 2026, from 4:00 to 5:00 PM Philippine Time (UTC+8)."}
+],additions:{items:["Christmas event gift: 1,000 coins and 50 medals"],characters:[],powerups:[]},storeUpdate:true},
+{version:"1.7.32",date:"December 1, 2026",title:"Grade & Program School Uniforms",intro:"Wear shared grade-group uniforms or choose a course-specific college outfit, while students get updated medal prices.",highlights:[
+ {icon:"📘",title:"Uniforms for each school stage",detail:"The Store now offers one shared Elementary uniform for Grades 1–6, one High School uniform for Grades 7–10, and one Senior High uniform for Grades 11–12."},
+ {icon:"🎓",title:"College uniforms by program",detail:"Each college program has its own color palette and uniform details. All uniforms can be previewed and equipped on any student."},
+  {icon:"★",title:"Updated student prices",detail:"Mico, Miley, and Jazzmin now cost 35 medal points. Belle and Tatupe now cost 40 medal points."},
+  {icon:"🐻",title:"Tatupe's visible trousers and fitted belt",detail:"Tatupe's trousers show clearly below his shirt, and his belt sits lower and closer to his waist."},
+  {icon:"🍎",title:"Belle and Tatupe join the logo",detail:"Belle holds an apple and Tatupe holds the letter A beside the readable Quiz Rush wordmark."}
+ ],additions:{items:["Elementary, High School, Senior High, and 13 course-specific College uniforms"],characters:[],powerups:[]},storeUpdate:true},
+{version:"1.7.31",date:"December 1, 2026",title:"Tatupe's Human Bear-Costume Look",intro:"Tatupe gets a human face, a bear hood and backward cap, and a detailed white-and-brown outfit.",highlights:[
+ {icon:"🐻",title:"A human student in a bear costume",detail:"Tatupe now has a natural human face framed by a brown bear hood, small bear ears, and a backward black cap. His outfit includes a white T-shirt, brown trousers, and detailed black shoes."},
+ {icon:"🌹",title:"A more detailed rose in Don Romantico's hand",detail:"The rose has layered petals, leaves, a defined stem, and fingers wrapped around the stem so it reads as held."},
+ {icon:"🎀",title:"Belle's pigtails stand out",detail:"Belle's twin ponytails are fuller, longer, and positioned farther out from the sides of her head, with visible blue hair ties."}
+],additions:{items:[],characters:["Tatupe · Human-faced bear-costume student"],powerups:[]},storeUpdate:true},
+{version:"1.7.30",date:"December 1, 2026",title:"Don Romantico & Belle's School Uniform",intro:"Kent is now Don Romantico, with a rose and 3D sparkles; Belle gets a blue uniform and long pigtails.",highlights:[
+ {icon:"🌹",title:"Meet Don Romantico",detail:"Kent's saved character ID and unlocks stay the same, but his display name is now Don Romantico. He holds a rose with a visible stem, surrounded by raised 3D sparkle designs."},
+ {icon:"🎀",title:"Belle's blue uniform and pigtails",detail:"Belle wears a light-blue school top, dark-blue skirt, white socks, and black shoes, with long twin pigtails attached at the sides of her head."},
+ {icon:"✨",title:"Miley's head details stay aligned",detail:"Miley's head is slightly smaller, with her hood, ears, and facial details scaled together to stay attached."}
+],additions:{items:[],characters:["Don Romantico · Mythical student · 40 medal points"],powerups:[]},storeUpdate:true},
+{version:"1.7.29",date:"December 1, 2026",title:"Miley's Midnight School Skirt",intro:"Miley's midnight-bunny look gets a pleated skirt that matches her pink star accents.",highlights:[
+ {icon:"🐰",title:"A skirt for Miley",detail:"Miley now wears a dark, pleated school skirt with rose-pink trim, coordinated with her midnight hood and velvet cape."}
+],additions:{items:[],characters:[],powerups:[]},storeUpdate:true},
+{version:"1.7.28",date:"December 1, 2026",title:"Student Detail Attachment Pass",intro:"Student facial details and costume pieces now sit against their character meshes.",highlights:[
+ {icon:"🦫",title:"Belle's face and ears",detail:"Belle's rounded ears now overlap the sides of her head; her nose and slim glasses follow the curved face surface instead of floating in front. Kent keeps his modest human-style back hair."}
+],additions:{items:[],characters:["Kent · Mythical student · 40 medal points"],powerups:[]},storeUpdate:true},
+{version:"1.7.17",date:"November 30, 2026",title:"Student Camera Views",intro:"Inspect students from several close-up camera angles in the Store.",highlights:[
+ {icon:"📷",title:"Four student views",detail:"Choose Full body, Face, Body, or Feet while browsing Students. Each view reframes the 3D preview, and you can switch views any time."}
+],additions:{items:[],characters:[],powerups:[]}},
+{version:"1.7.16",date:"November 30, 2026",title:"Kent's Updated Look",intro:"Kent's 3D design now more closely reflects the reference look.",highlights:[
+ {icon:"🕶️",title:"More detail for Kent",detail:"Kent now has fuller, layered dark hair, oversized black sunglasses, a tan, cream, and charcoal striped sweater with matching sleeves, and a clearly visible pink tongue-out grin. He remains Mythical and costs 40 medal points."}
+],additions:{items:[],characters:["Kent · Mythical student · 40 medal points"],powerups:[]},storeUpdate:true},
+{version:"1.7.16",date:"November 30, 2026",title:"Meet Kent, the Mythical Student",intro:"A new playful Mythical student joins the school adventure.",highlights:[
+ {icon:"🕶️",title:"Kent joins the Mythical students",detail:"Kent has a distinctive tousled hairstyle, star-accented dark glasses, a cozy three-tone school sweater, and a playful smile. Unlock him for 40 medal points."}
+],additions:{items:[],characters:["Kent · Mythical student · 40 medal points"],powerups:[]},storeUpdate:true},
+{version:"1.7.14",date:"November 30, 2026",title:"Jazzmin's Pink Outfit & Navi's Price",intro:"Jazzmin gets a brighter school look, and Navi is now easier to unlock.",highlights:[
+ {icon:"🐰",title:"A new pink outfit for Jazzmin",detail:"Jazzmin now wears a detailed pink school outfit with a pleated skirt, a white bunny face, expressive eyes, a rosy nose and smile, and her lilac satchel. Her price remains 32 medal points, matching Miley."},
+ {icon:"🪽",title:"Navi now costs 8 medals",detail:"Navi's Legendary student unlock price is now 8 medal points."},
+ {icon:"🦫",title:"Bellaty is now Belle",detail:"The beaver student's display name is now Belle. Her existing student unlock and saved progress remain intact."},
+ {icon:"💾",title:"Existing player saves are kept",detail:"Deploying an update to the same site address does not reset browser-saved coins, medals, missions, or unlocked items. Keep the same domain and do not clear players' browser/site data."}
+],additions:{items:[],characters:["Jazzmin · Legendary bunny student · 32 medal points","Navi · Legendary sky-manta student · 8 medal points"],powerups:[]},storeUpdate:true},
+{version:GAME_VERSION,date:"November 30, 2026",title:"Expanded Quick Run Question Banks",intro:"Every Quick Run grade, strand, and college program now has a 1,000-question variation pool.",highlights:[
+ {icon:"📚",title:"1,000 question variations per selection",detail:"Quick Run builds a separate pool for the selected grade and subject, strand, or college program from its curated curriculum questions, with varied question prompts and answer choices. Questions do not repeat until that pool has been used; difficulty still increases as the run progresses."}
+],additions:{items:[],characters:[],powerups:[]}},
+{version:"1.7.11",date:"November 30, 2026",title:"Mobile Login & Screen Fit",intro:"Login fields no longer trigger iPhone's automatic zoom, and the sign-in card adapts to the visible mobile screen.",highlights:[
+ {icon:"📱",title:"Stable login framing",detail:"Email and password fields use a mobile-friendly text size to prevent automatic focus zoom. The sign-in card respects safe areas and the dynamic viewport when the on-screen keyboard opens."}
+],additions:{items:[],characters:[],powerups:[]}},
+{version:"1.7.10",date:"November 30, 2026",title:"Play Story Coming Soon",intro:"Play Story is temporarily unavailable while the complete story adventure is being prepared.",highlights:[
  {icon:"📖",title:"Coming soon notice",detail:"Choosing Play Story now displays a Coming soon message instead of opening the storybook. The story adventure will return when its chapters are ready."}
 ],additions:{items:[],characters:[],powerups:[]}},
 {version:"1.7.9",date:"November 30, 2026",title:"Grade 1 Story Journey & Quiz Bee",intro:"Chapter 1 now follows a student through their first Grade 1 school year, a real timed Quiz Bee, and moving-up day.",highlights:[
@@ -2009,7 +2196,7 @@ const GAME_RELEASES=[
  {icon:"🔔",title:"New-content badges",detail:"News, Store updates, weekly spins, and newly earned achievements show clear notification badges until viewed or used."}
 ],additions:{items:[],characters:[],powerups:[]}},
 {version:"1.1.1",date:"November 29, 2026",title:"Student Rarity & Medal Prices",intro:"Special student prices now better reflect their rarity, and their rarity labels are clearer in the Store.",highlights:[
- {icon:"🏅",title:"Rarity-based medal prices",detail:"Elite students: Drako 10, Unie 15, and Troy 20 medals. Rare students: Tatupe 20 and Bellaty 25 medals. Mico remains Legendary at 30 medals."},
+ {icon:"🏅",title:"Rarity-based medal prices",detail:"Elite students: Drako 10, Unie 15, and Troy 20 medals. Rare students: Tatupe 20 and Belle 25 medals. Mico remains Legendary at 30 medals."},
  {icon:"✨",title:"Legendary prices retained",detail:"Pippa, Mallow, Solara, and Tiko keep their existing medal prices."}
 ],additions:{items:[],characters:[],powerups:[]},storeUpdate:true},
 {version:"1.1.0",date:"November 29, 2026",title:"Student Motion & New Friends Update",intro:"Smoother student movement, a new Store look, and two animal-costume characters arrive in Quiz Rush.",highlights:[
@@ -2044,10 +2231,11 @@ function dailyMissionData(){ensureDailyRewards();return[
 function weeklyGiftItem(){if(SV.weeklyGiftClaim===weekStamp())return HATS.find(item=>item.id===SV.weeklyGiftItemId)||null;const available=HATS.filter(item=>item.p&&!SV.hats.includes(item.id));if(!available.length)return null;return available[Math.floor(new Date(weekStamp()).getTime()/86400000)%available.length]}
 function latestStoreUpdate(){return GAME_RELEASES.find(release=>release.storeUpdate)||null}
 function storeUpdateUnread(){const release=latestStoreUpdate();return !!release&&SV.storeReadVersion!==release.version}
-function notificationItems(){ensureDailyRewards();ensureWheelState();const items=[],free=wheelFreeRemaining(),tasks=dailyMissionData(),ready=tasks.filter(task=>task.progress>=task.goal&&!SV.dailyRewards.claimed[task.id]),done=tasks.filter(task=>task.progress>=task.goal).length,newAwards=unseenAwardEntries();if(free>0)items.push({icon:"🎡",title:"Weekly free spins ready",detail:free+" free spin"+(free===1?" is":"s are")+" available this week.",action:"spin",label:"Spin",unread:true});if(storeUpdateUnread())items.push({icon:"🛒",title:"New Store update",detail:"New students or Store changes are ready to discover.",action:"shop",label:"View",unread:true});if(newAwards.length)items.push({icon:"🏆",title:newAwards.length+" new achievement"+(newAwards.length===1?"":"s"),detail:"Your newly earned trophies, medals, or diplomas are waiting in your cabinet.",action:"achievements",label:"View",unread:true});if(SV.weeklyGiftClaim!==weekStamp())items.push({icon:"🎁",title:"Weekly gift ready to claim",detail:weeklyGiftItem()?"Claim this week's gift and accessory.":"Claim this week's coin bundle.",action:"gift",label:"Claim",unread:true});items.push({icon:"🎯",title:ready.length?ready.length+" mission reward"+(ready.length===1?"":"s")+" ready":"Daily missions",detail:ready.length?"Claim your completed daily mission rewards.":done+" of "+tasks.length+" goals complete today. Keep going for more rewards.",action:"missions",label:"View",unread:ready.length>0});const latest=GAME_RELEASES[0];items.push({icon:"🆕",title:SV.releaseReadVersion===GAME_VERSION?"Version "+GAME_VERSION+" release notes":"New game update · "+GAME_VERSION,detail:latest.title+" — read the complete update notes.",action:"release",label:"Read",unread:SV.releaseReadVersion!==GAME_VERSION});return items}
+function ninongGiftStatus(now=Date.now()){if(now<NINONG_GIFT_START)return"upcoming";if(now<NINONG_GIFT_END)return"active";return"ended"}
+function notificationItems(){ensureDailyRewards();ensureWheelState();const items=[],free=wheelFreeRemaining(),tasks=dailyMissionData(),ready=tasks.filter(task=>task.progress>=task.goal&&!SV.dailyRewards.claimed[task.id]),done=tasks.filter(task=>task.progress>=task.goal).length,newAwards=unseenAwardEntries(),giftStatus=ninongGiftStatus();if(free>0)items.push({icon:"🎡",title:"Weekly free spins ready",detail:free+" free spin"+(free===1?" is":"s are")+" available this week.",action:"spin",label:"Spin",unread:true});if(storeUpdateUnread())items.push({icon:"🛒",title:"New Store update",detail:"New students or Store changes are ready to discover.",action:"shop",label:"View",unread:true});if(newAwards.length)items.push({icon:"🏆",title:newAwards.length+" new achievement"+(newAwards.length===1?"":"s"),detail:"Your newly earned trophies, medals, or diplomas are waiting in your cabinet.",action:"achievements",label:"View",unread:true});if(giftStatus==="active"&&SV.ninongGiftClaim!==NINONG_GIFT_EVENT_ID)items.push({icon:"🎄",title:"Maagang Pamasko ni Ninong is live!",detail:"Claim 1,000 coins and 50 medals from the Gifts box before 5:00 PM Philippine Time.",action:"gift",label:"Claim",unread:true});if(SV.weeklyGiftClaim!==weekStamp())items.push({icon:"🎁",title:"Weekly gift ready to claim",detail:weeklyGiftItem()?"Claim this week's gift and accessory.":"Claim this week's coin bundle.",action:"gift",label:"Claim",unread:true});items.push({icon:"🎯",title:ready.length?ready.length+" mission reward"+(ready.length===1?"":"s")+" ready":"Daily missions",detail:ready.length?"Claim your completed daily mission rewards.":done+" of "+tasks.length+" goals complete today. Keep going for more rewards.",action:"missions",label:"View",unread:ready.length>0});const latest=GAME_RELEASES[0];items.push({icon:"🆕",title:SV.releaseReadVersion===GAME_VERSION?"Version "+GAME_VERSION+" release notes":"New game update · "+GAME_VERSION,detail:latest.title+" — read the complete update notes.",action:"release",label:"Read",unread:SV.releaseReadVersion!==GAME_VERSION});return items}
 function updateNavigationBadges(){const unseen=newAwardsCount(),freeSpins=wheelFreeRemaining(),newsUnread=SV.releaseReadVersion!==GAME_VERSION,shopUnread=storeUpdateUnread();document.querySelectorAll("[data-nav-alert]").forEach(badge=>{const kind=badge.dataset.navAlert,count=kind==="achievements"?unseen:kind==="shop"?Number(shopUnread):kind==="news"?Number(newsUnread):0;badge.textContent=count>9?"9+":String(count);badge.hidden=count===0;const button=badge.closest("button");if(button){const label=kind==="achievements"?"Achievements":kind==="shop"?"Store":"News";button.setAttribute("aria-label",count?label+", "+count+" new":label)}});const spin=$("#wheelOpen");if(spin){spin.setAttribute("aria-label",freeSpins?"Open weekly prize spin, "+freeSpins+" free spins available":"Open weekly prize spin");spin.dataset.badge=String(freeSpins)}}
 function updateNotificationBadge(){const count=notificationItems().filter(item=>item.unread).length;document.querySelectorAll(".notification-open").forEach(button=>{const badge=button.querySelector(".notification-badge");if(!badge)return;badge.textContent=count>9?"9+":String(count);badge.hidden=count===0;button.setAttribute("aria-label",count?"Open notifications, "+count+" new":"Open notifications")})}
-function updateRewardShortcuts(){ensureDailyRewards();ensureWheelState();const ready=dailyMissionData().some(task=>task.progress>=task.goal&&!SV.dailyRewards.claimed[task.id]),freeSpins=wheelFreeRemaining();$("#missionOpen").classList.toggle("ready",ready);$("#weeklyGiftOpen").classList.toggle("ready",SV.weeklyGiftClaim!==weekStamp());$("#wheelOpen").classList.toggle("ready",freeSpins>0);$("#wheelOpen").dataset.badge=String(freeSpins);updateNavigationBadges();updateNotificationBadge()}
+function updateRewardShortcuts(){ensureDailyRewards();ensureWheelState();const ready=dailyMissionData().some(task=>task.progress>=task.goal&&!SV.dailyRewards.claimed[task.id]),freeSpins=wheelFreeRemaining(),eventLive=ninongGiftStatus()==="active"&&SV.ninongGiftClaim!==NINONG_GIFT_EVENT_ID;$("#missionOpen").classList.toggle("ready",ready);$("#weeklyGiftOpen").classList.toggle("ready",SV.weeklyGiftClaim!==weekStamp()||eventLive);$("#weeklyGiftOpen").classList.toggle("holiday-ready",eventLive);$("#weeklyGiftOpen").setAttribute("aria-label",eventLive?"Open gifts · Maagang Pamasko ni Ninong is live":"Open free and weekly gifts");$("#wheelOpen").classList.toggle("ready",freeSpins>0);$("#wheelOpen").dataset.badge=String(freeSpins);updateNavigationBadges();updateNotificationBadge()}
 function renderNotifications(){const list=$("#notificationList");list.textContent="";$("#notificationVersion").textContent="v"+GAME_VERSION;notificationItems().forEach(item=>{const card=document.createElement("article"),icon=document.createElement("span"),copy=document.createElement("span"),title=document.createElement("b"),detail=document.createElement("small"),button=document.createElement("button");card.className="notification-item";icon.className="notification-item-icon";icon.setAttribute("aria-hidden","true");icon.textContent=item.icon;copy.className="notification-item-copy";title.textContent=item.title;detail.textContent=item.detail;copy.append(title,detail);button.type="button";button.className=item.unread?"big":"big alt";button.textContent=item.label;button.onclick=()=>openNotificationTarget(item.action);card.append(icon,copy,button);list.append(card)})}
 function canClaimAccountRewards(){return !!(authUser&&legalConsentGranted&&navigator.onLine)}
 function requireAccountForRewards(){if(canClaimAccountRewards())return true;openWelcomeLogin(!navigator.onLine?"Connect to the internet and log in to claim account rewards.":!authUser?"Log in or create an account to claim gifts, spins, and daily rewards.":"Accept the Terms of Service and Privacy Policy to claim account rewards.");return false}
@@ -2058,11 +2246,14 @@ function openReleaseNotes(){SV.releaseReadVersion=GAME_VERSION;save();updateNavi
 function renderDailyMissions(){const list=$("#dailyMissionList");list.textContent="";dailyMissionData().forEach(task=>{const claimed=!!SV.dailyRewards.claimed[task.id],complete=task.progress>=task.goal,card=document.createElement("article"),icon=document.createElement("span"),copy=document.createElement("span"),title=document.createElement("b"),detail=document.createElement("small"),reward=document.createElement("span"),button=document.createElement("button");card.className="daily-mission-card";icon.className="daily-mission-icon";icon.textContent=task.icon;copy.className="daily-mission-copy";title.textContent=task.title;detail.textContent=task.detail+" · "+task.progress+"/"+task.goal;copy.append(title,detail);reward.className="daily-mission-reward";reward.textContent="+"+task.coins+" coins · +"+task.medals+" medal";button.type="button";button.className=complete&&!claimed?"big":"big alt";button.textContent=claimed?"Claimed ✓":complete?canClaimAccountRewards()?"Claim":"Log in to claim":"In progress";button.disabled=!complete||claimed;button.onclick=()=>claimDailyMission(task.id);card.append(icon,copy,reward,button);list.append(card)})}
 function openDailyMissions(){ensureDailyRewards();renderDailyMissions();updateRewardShortcuts();$("#missionsModal").classList.add("on")}
 function claimDailyMission(id){ensureDailyRewards();const task=dailyMissionData().find(item=>item.id===id);if(!task||task.progress<task.goal||SV.dailyRewards.claimed[id])return;if(!requireAccountForRewards())return;SV.dailyRewards.claimed[id]=true;SV.coins+=task.coins;SV.medals+=task.medals;save();cur();updateProfileUI();updateEnvCard();renderDailyMissions();updateRewardShortcuts();SFX.buy()}
-function renderWeeklyGift(){const claimed=SV.weeklyGiftClaim===weekStamp(),item=weeklyGiftItem();$("#weeklyGiftItemIcon").textContent=item?item.e:"🪙";$("#weeklyGiftItemName").textContent=item?item.n:"Coin bundle";$("#weeklyGiftDetails").textContent=item?"+120 coins · free accessory":"+250 coins · all accessories collected";$("#weeklyGiftStatus").textContent=claimed?"This week's gift is claimed. Come back next Monday!":!canClaimAccountRewards()?"Log in to claim this weekly gift and its accessory.":item?"Claim once this week for a free accessory and coins.":"You already own every accessory, so claim a bigger coin bundle!";const button=$("#weeklyGiftClaim");button.disabled=claimed;button.textContent=claimed?"Claimed ✓":canClaimAccountRewards()?"Claim weekly gift":"Log in to claim"}
+function renderNinongGift(){const card=$("#ninongGiftEvent"),status=ninongGiftStatus(),claimed=SV.ninongGiftClaim===NINONG_GIFT_EVENT_ID;card.hidden=status==="ended";const message=$("#ninongGiftStatus"),button=$("#ninongGiftClaim");if(status==="upcoming")message.textContent="Coming today at 4:00 PM! The gift can be claimed for one hour.";else if(claimed)message.textContent="Pamasko claimed! Enjoy your 1,000 coins and 50 medals. 🎉";else if(!canClaimAccountRewards())message.textContent="The event is live! Log in with an account to claim this gift.";else message.textContent="The gift is ready! Claim before 5:00 PM Philippine Time.";button.disabled=status!=="active"||claimed;button.textContent=claimed?"Gift claimed ✓":status==="upcoming"?"Available at 4:00 PM":canClaimAccountRewards()?"Claim Christmas gift":"Log in to claim"}
+function renderWeeklyGift(){const claimed=SV.weeklyGiftClaim===weekStamp(),item=weeklyGiftItem();renderNinongGift();$("#weeklyGiftItemIcon").textContent=item?item.e:"🪙";$("#weeklyGiftItemName").textContent=item?item.n:"Coin bundle";$("#weeklyGiftDetails").textContent=item?"+120 coins · free accessory":"+250 coins · all accessories collected";$("#weeklyGiftStatus").textContent=claimed?"This week's gift is claimed. Come back next Monday!":!canClaimAccountRewards()?"Log in to claim this weekly gift and its accessory.":item?"Claim once this week for a free accessory and coins.":"You already own every accessory, so claim a bigger coin bundle!";const button=$("#weeklyGiftClaim");button.disabled=claimed;button.textContent=claimed?"Claimed ✓":canClaimAccountRewards()?"Claim weekly gift":"Log in to claim"}
 function openWeeklyGift(){renderWeeklyGift();updateRewardShortcuts();$("#weeklyGiftModal").classList.add("on")}
 function claimWeeklyGift(){if(!requireAccountForRewards())return;const week=weekStamp();if(SV.weeklyGiftClaim===week)return;const item=weeklyGiftItem();if(item)SV.hats.push(item.id);SV.coins+=item?120:250;SV.weeklyGiftClaim=week;SV.weeklyGiftItemId=item?item.id:"";save();cur();updateProfileUI();updateEnvCard();renderWeeklyGift();updateRewardShortcuts();SFX.buy()}
+function claimNinongGift(){if(SV.ninongGiftClaim===NINONG_GIFT_EVENT_ID)return;if(ninongGiftStatus()!=="active")return;if(!requireAccountForRewards())return;SV.coins+=1000;SV.medals+=50;SV.ninongGiftClaim=NINONG_GIFT_EVENT_ID;save();cur();updateProfileUI();updateEnvCard();renderWeeklyGift();updateRewardShortcuts();SFX.yay()}
 function recordDailyProgress(correct){ensureDailyRewards();SV.dailyRewards.runs=Math.min(1,(Number(SV.dailyRewards.runs)||0)+1);SV.dailyRewards.correct=Math.min(5,(Number(SV.dailyRewards.correct)||0)+Math.max(0,Number(correct)||0))}
-$("#weeklyGiftOpen").onclick=openWeeklyGift;$("#missionOpen").onclick=openDailyMissions;$("#wheelOpen").onclick=openPrizeWheel;$("#wheelSpinFree").onclick=()=>spinPrizeWheel(false);$("#wheelSpinPaid").onclick=()=>spinPrizeWheel(true);$("#wheelResultClose").onclick=closeWheelResult;$("#wheelResult").onclick=event=>{if(event.target===$("#wheelResult"))closeWheelResult()};$("#weeklyGiftClaim").onclick=claimWeeklyGift;
+$("#weeklyGiftOpen").onclick=openWeeklyGift;$("#missionOpen").onclick=openDailyMissions;$("#wheelOpen").onclick=openPrizeWheel;$("#wheelSpinFree").onclick=()=>spinPrizeWheel(false);$("#wheelSpinPaid").onclick=()=>spinPrizeWheel(true);$("#wheelResultClose").onclick=closeWheelResult;$("#wheelResult").onclick=event=>{if(event.target===$("#wheelResult"))closeWheelResult()};$("#weeklyGiftClaim").onclick=claimWeeklyGift;$("#ninongGiftClaim").onclick=claimNinongGift;
+window.setInterval(()=>{if($("#weeklyGiftModal").classList.contains("on"))renderWeeklyGift();updateRewardShortcuts()},15000);
 function appendHeaderActions(target){const notification=document.createElement("button");notification.className="notification-open";notification.type="button";notification.textContent="🔔";notification.setAttribute("aria-label","Open notifications");notification.setAttribute("aria-haspopup","dialog");const badge=document.createElement("span");badge.className="notification-badge";badge.hidden=true;badge.setAttribute("aria-hidden","true");notification.append(badge);notification.onclick=openNotifications;const settings=document.createElement("button");settings.className="settings-open";settings.type="button";settings.textContent="⚙";settings.setAttribute("aria-label","Open game settings");settings.onclick=openSettings;target.append(notification,settings)}
 function cur(){document.querySelectorAll(".currency-toolbar").forEach(e=>{e.textContent="";
  [["COINS",SV.coins,"coin","✦"],["MEDALS",SV.medals,"medal","★"]].forEach(([label,value,kind,mark])=>{const s=document.createElement("span");s.className="pill";s.setAttribute("aria-label",label+" "+value);s.innerHTML="<span class='currency-icon "+kind+"' aria-hidden='true'>"+mark+"</span><span>"+Number(value||0).toLocaleString()+"</span>";e.append(s)});appendHeaderActions(e)});
@@ -2432,8 +2623,11 @@ async function lbShow(){const l=$("#lbl");l.textContent="";scr("lb");
 $("#lbb").onclick=()=>lbShow();$("#rlb").onclick=()=>lbShow();$("#lbm").onclick=()=>scr("menu");$("#rm").onclick=()=>scr("menu");
 $("#again").onclick=()=>S.last&&start(S.last.label);
 /* ---- store ---- */
-let tab="ch",PVRoom=null;
-[["ch","🎒","Students"],["room","🏫","Classrooms"],["hat","🎀","Accessories"],["it","⚡","Power-ups"]].forEach(([k,icon,n])=>{const b=document.createElement("button"),i=document.createElement("span"),label=document.createElement("span");i.className="tab-icon";i.setAttribute("aria-hidden","true");i.textContent=icon;label.textContent=n;b.append(i,label);b.dataset.k=k;b.onclick=()=>{tab=k;store()};$("#tabs").append(b)});
+let tab="ch",PVRoom=null,studentPov="full";
+const studentPovTargets={full:{distance:5.7,targetY:1.58,fov:36,label:"Full body"},face:{distance:2.9,targetY:2.2,fov:38,label:"Face"},body:{distance:2.65,targetY:1.16,fov:38,label:"Body"},feet:{distance:1.75,targetY:.31,fov:38,label:"Feet"}};
+function updateStudentPovControls(){const controls=$("#studentPovControls");controls.hidden=tab!=="ch";controls.querySelectorAll("[data-student-pov]").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.studentPov===studentPov)))}
+$("#studentPovControls").addEventListener("click",event=>{const button=event.target.closest("[data-student-pov]");if(!button)return;studentPov=button.dataset.studentPov;updateStudentPovControls();msg("Showing "+studentPovTargets[studentPov].label.toLowerCase()+" view.");SFX.tick()});
+[["ch","🎒","Students"],["room","🏫","Classrooms"],["hat","🎀","Accessories"],["uniform","👔","Uniforms"],["it","⚡","Power-ups"]].forEach(([k,icon,n])=>{const b=document.createElement("button"),i=document.createElement("span"),label=document.createElement("span");i.className="tab-icon";i.setAttribute("aria-hidden","true");i.textContent=icon;label.textContent=n;b.append(i,label);b.dataset.k=k;b.onclick=()=>{tab=k;store()};$("#tabs").append(b)});
 const msg=t=>{$("#sm").textContent=t};
 function priceMarkup(kind,amount){const isMedal=kind==="medals",label=isMedal?"medal points":"coins",icon=isMedal?"★":"✦";return"<span class='store-price' aria-label='"+Number(amount).toLocaleString()+" "+label+"'><span class='currency-icon "+(isMedal?"medal":"coin")+"' aria-hidden='true'>"+icon+"</span><span>"+Number(amount).toLocaleString()+"</span></span>"}
 function classroomItems(){return[{id:"starter",grade:0,style:0,name:CLASSROOM_THEMES[0].name,price:0,currency:"coins",unlocked:true},...Array.from({length:13},(_,index)=>{const grade=index+1,style=CLASSROOM_THEMES[grade],currency=grade>=11?"medals":"coins",price=grade>=11?99+(grade-11)*30:200+(grade-1)*100;return{id:"grade-"+grade,grade,style:grade,name:gname(grade)+" · "+style.name,price,currency,unlocked:SV.diplomas.some(diploma=>diploma&&Number(diploma.grade)===grade)}})]}
@@ -2441,26 +2635,27 @@ function classroomLook(id){const items=classroomItems(),item=items.find(classroo
 function classroomRequirement(item){if(item.grade===0)return"Your starter classroom · always available.";return"Complete all 48 levels in any "+(item.grade===13?"college-program":"Grade "+item.grade)+" mission to unlock this classroom."}
 function renderClassroomStore(list){classroomItems().forEach(item=>{const owned=SV.ownedClassrooms.includes(item.id),equipped=SV.classroom===item.id,look=CLASSROOM_THEMES[item.style],active=PVRoom||SV.classroom,card=document.createElement("article"),icon=document.createElement("div"),copy=document.createElement("div"),title=document.createElement("b"),teacher=document.createElement("small"),requirement=document.createElement("small"),button=document.createElement("button");card.className="card classroom-card"+(equipped?" is-equipped":"")+(active===item.id&&!equipped?" pv":"");icon.className="em";icon.textContent=look.icon;copy.className="t";title.textContent=item.name;teacher.textContent="Teacher: "+look.teacher;requirement.textContent=item.grade===0?"Your starter classroom · always available.":owned?"Unlocked · "+(item.currency==="medals"?"medals":"coins")+" paid":classroomRequirement(item);copy.append(title,teacher,requirement);button.type="button";button.disabled=!owned&&!item.unlocked;button.className=equipped?"sel":"";if(equipped)button.textContent="In use ✓";else if(owned)button.textContent="Use classroom";else if(!item.unlocked)button.textContent="🔒 Finish mission";else button.innerHTML="Buy · "+priceMarkup(item.currency,item.price);button.onclick=()=>{if(!item.unlocked){msg(classroomRequirement(item));return}if(owned){SV.classroom=item.id;PVRoom=null;save();refreshClassroom();store();updateProfileUI();msg("Now using "+item.name+".");SFX.ok();return}if(SV[item.currency]<item.price){msg("Not enough "+(item.currency==="medals"?"medals":"coins")+" to buy this classroom.");return}SV[item.currency]-=item.price;SV.ownedClassrooms.push(item.id);SV.classroom=item.id;PVRoom=null;save();refreshClassroom();store();updateProfileUI();msg("Bought and equipped "+item.name+"!");SFX.buy()};card.onclick=event=>{if(event.target.closest("button"))return;PVRoom=item.id;refreshClassroom();store();msg("Previewing "+item.name+" · "+look.teacher+" teaches here.")};card.append(icon,copy,button);list.append(card)})}
 function storeRunnersByPrice(){const tier=runner=>runner.m?2:runner.p?1:0;return CH.map((runner,index)=>({runner,index})).sort((a,b)=>{const aTier=tier(a.runner),bTier=tier(b.runner);return aTier-bTier||(aTier===1?a.runner.p-b.runner.p:aTier===2?a.runner.m-b.runner.m:0)||a.index-b.index}).map(entry=>entry.runner)}
-function store(){const update=latestStoreUpdate();if(update&&SV.storeReadVersion!==update.version){SV.storeReadVersion=update.version;save()}cur();msg(tab==="room"?"Preview a classroom, then complete a full mission course to unlock it.":tab==="hat"?"Tap any accessory card to preview it on your selected student.":tab==="ch"?"Tap a student to preview their look and special move.":"Choose a power-up to read its effect.");[...$("#tabs").children].forEach(b=>b.classList.toggle("sel",b.dataset.k===tab));const l=$("#sl");l.textContent="";if(tab==="room"){renderClassroomStore(l);return}
- (tab==="ch"?storeRunnersByPrice():tab==="hat"?HATS:ITEMS).forEach(it=>{
-  const own=tab==="ch"?it.id==="pusa"||SV.own.includes(it.id):tab==="hat"?SV.hats.includes(it.id):false;
-  const eq=tab==="ch"?SV.ch===it.id:tab==="hat"?SV.hat===it.id:false;
+function store(){const update=latestStoreUpdate();if(update&&SV.storeReadVersion!==update.version){SV.storeReadVersion=update.version;save()}cur();msg(tab==="room"?"Preview a classroom, then complete a full mission course to unlock it.":tab==="hat"?"Tap any accessory card to preview it on your selected student.":tab==="uniform"?"Preview a uniform, then equip it to dress every student.":tab==="ch"?"Tap a student to preview their look and special move.":"Choose a power-up to read its effect.");updateStudentPovControls();[...$("#tabs").children].forEach(b=>b.classList.toggle("sel",b.dataset.k===tab));const l=$("#sl");l.textContent="";if(tab==="room"){renderClassroomStore(l);return}
+ (tab==="ch"?storeRunnersByPrice():tab==="hat"?HATS:tab==="uniform"?UNIFORMS:ITEMS).forEach(it=>{
+  const own=tab==="ch"?it.id==="pusa"||SV.own.includes(it.id):tab==="hat"?SV.hats.includes(it.id):tab==="uniform"?SV.uniforms.includes(it.id):false;
+  const eq=tab==="ch"?SV.ch===it.id:tab==="hat"?SV.hat===it.id:tab==="uniform"?SV.uniform===it.id:false;
   const c=document.createElement("div");c.className="card";const em=document.createElement("div");em.className="em"+(tab==="hat"?" accessory-3d":tab==="ch"?" student-portrait":"");if(tab==="ch"){const img=document.createElement("img");img.src=avatarPortrait(CH.indexOf(it));img.alt=it.n+" 3D portrait";em.append(img)}else em.textContent=it.e;
   const t=document.createElement("div");t.className="t";const nm=document.createElement("b");nm.textContent=it.n;t.append(nm);
   const rarity=it.rarity||(it.lim?"LIMITED":"");if(rarity||!own&&(tab==="ch"||tab==="hat")){const g=document.createElement("span");g.className="tag";g.textContent=rarity?(own?rarity:"🔒 "+rarity):"🔒 LOCKED";t.append(g)}
-  if(tab!=="ch"){const d=document.createElement("small");d.textContent=tab==="it"?it.d+" · You have "+SV.inv[it.id]:it.d;t.append(d)}
+  if(tab!=="ch"){const d=document.createElement("small");d.textContent=tab==="it"?it.d+" · You have "+SV.inv[it.id]:tab==="uniform"?it.grade+" · "+it.detail:it.d;t.append(d)}
   const b=document.createElement("button"),accountUnlock=!!(it.lim||it.m||it.p),accountOnline=!!(authUser&&legalConsentGranted&&navigator.onLine),priceKind=it.m?"medals":"coins",price=it.m||it.p;
   if(own&&it.lim&&!accountOnline)b.textContent="🔐 SIGN IN TO EQUIP";
   else if(own)b.textContent=eq?"Equipped ✓":"Equip";
   else if(accountUnlock&&!accountOnline)b.innerHTML="🔐 SIGN IN · "+priceMarkup(priceKind,price);
-  else b.innerHTML=(tab==="ch"||tab==="hat"?"🔒 ":"")+priceMarkup(priceKind,price);
+  else b.innerHTML=(tab==="ch"||tab==="hat"||tab==="uniform"?"🔒 ":"")+priceMarkup(priceKind,price);
   if(eq)b.className="sel";
-  b.onclick=()=>{PV=null;PVHat=null;if(own&&it.lim&&!accountOnline){openWelcomeLogin("Log in online to equip limited items.");return}if(own){if(tab==="ch")SV.ch=it.id;else SV.hat=eq?"":it.id;save();refreshPl();store();updateProfileUI();au();say(1,"happy");return}
+  b.onclick=()=>{PV=null;PVHat=null;PVUniform=null;if(own&&it.lim&&!accountOnline){openWelcomeLogin("Log in online to equip limited items.");return}if(own){if(tab==="ch")SV.ch=it.id;else if(tab==="uniform")SV.uniform=eq?"":it.id;else SV.hat=eq?"":it.id;save();refreshPl();store();updateProfileUI();au();say(1,"happy");return}
    if(accountUnlock&&!accountOnline){if(!authUser||!legalConsentGranted)openWelcomeLogin(!navigator.onLine?"Connect online and log in to unlock this item.":!authUser?"Log in to unlock limited or premium items.":"Accept the Terms of Service and Privacy Policy to use account features.");else msg("Connect to the internet to use account-only items.");return}
    const bal=it.m?"medals":"coins",price=it.m||it.p;if(SV[bal]<price){msg("Not enough "+(it.m?"medal points":"coins")+" yet — keep running!");return}
-   SV[bal]-=price;if(tab==="ch"){SV.own.push(it.id);SV.ch=it.id}else if(tab==="hat"){SV.hats.push(it.id);SV.hat=it.id}else SV.inv[it.id]++;save();refreshPl();store();updateProfileUI();msg("Bought "+it.n+"!");SFX.buy();say(1,"excited")};
+   SV[bal]-=price;if(tab==="ch"){SV.own.push(it.id);SV.ch=it.id}else if(tab==="hat"){SV.hats.push(it.id);SV.hat=it.id}else if(tab==="uniform"){SV.uniforms.push(it.id);SV.uniform=it.id}else SV.inv[it.id]++;save();refreshPl();store();updateProfileUI();msg("Bought "+it.n+"!");SFX.buy();say(1,"excited")};
   if(tab==="ch"){c.classList.toggle("pv",PV===CH.indexOf(it));c.onclick=e=>{if(e.target.closest("button"))return;PV=CH.indexOf(it);PVHat=null;refreshPl();store();say(it.id);msg("Previewing student "+it.n)}}
   if(tab==="hat"){c.classList.toggle("pv",PVHat===it.id);c.onclick=e=>{if(e.target.closest("button"))return;PVHat=it.id;refreshPl();store();msg("Previewing "+it.n+" on "+CH[PV!=null?PV:CHi()].n)}}
+  if(tab==="uniform"){c.classList.toggle("pv",PVUniform===it.id||PVUniform===null&&SV.uniform===it.id);c.onclick=e=>{if(e.target.closest("button"))return;PVUniform=it.id;refreshPl();store();msg("Previewing "+it.name+" on "+CH[PV!=null?PV:CHi()].n)}}
   c.append(em,t,b);l.append(c)})}
 $("#stb").onclick=()=>{scr("store");store()};$("#rst").onclick=()=>{scr("store");store()};$("#stm").onclick=()=>{PV=null;refreshPl();scr("menu")};
 /* ---- audio, voices, signature moves ---- */
@@ -2520,7 +2715,7 @@ function togMute(){mute=!mute;syncAudioVolumes();document.querySelectorAll(".mtb
 function togMusic(){musicMuted=!musicMuted;syncAudioVolumes();saveAudioPrefs();refreshSettings();if(musicMuted)music(false);else{au();music(true,run?1:0)}}
 function togHints(){hintsEnabled=!hintsEnabled;saveAudioPrefs();refreshSettings()}
 function say(id){SFX.character(typeof id==="string"?id:CH[CHi()].id)}
-const SIG={pusa:"flip",kuneho:"hop",dino:"stomp",robo:"dance",panda:"roll",fox:"twirl",pingu:"slide",drako:"flap",uni:"sparkle",gold:"flex",tiger:"pounce",frog:"bounce",bellaty:"twirl",tatupe:"stomp",pippa:"sparkle",mallow:"bounce",solara:"pounce",tiko:"sparkle"};
+const SIG={pusa:"flip",kuneho:"hop",dino:"stomp",robo:"dance",panda:"roll",fox:"twirl",pingu:"slide",drako:"flap",uni:"sparkle",gold:"flex",tiger:"pounce",frog:"bounce",bellaty:"twirl",tatupe:"stomp",pippa:"sparkle",mallow:"bounce",solara:"pounce",tiko:"sparkle",miley:"hop",navi:"sparkle",jazzmin:"hop",kent:"flex"};
 function sigStart(q){if(sg||!pl)return;sg={k:SIG[CH[CHi()].id],t:0,d:1.3,by:pl.rotation.y,v:0};if(!q){say(0,"excited");SFX.pw()}}
 function sigGo(){if(!run||sg||run.cd>0)return;run.cd=8;sigStart()}
 function sigStep(dt){if(!sg)return;sg.t+=dt;const p=Math.min(1,sg.t/sg.d),e=Math.sin(p*Math.PI),k=sg.k,A=arms,L=legs,PI=Math.PI;
@@ -2544,7 +2739,7 @@ function sp(g,r,c,x,y,z,sx=1,sy=1,sz=1,ol=1){const m=new THREE.Mesh(new THREE.Sp
  if(ol){const o=new THREE.Mesh(m.geometry,OL);o.position.copy(m.position);o.scale.set(sx*1.07,sy*1.07,sz*1.07);g.add(o)}return m}
 function cn(g,r,h,c,x,y,z,rx=0,rz=0){const m=new THREE.Mesh(new THREE.ConeGeometry(r,h,18),M(c));m.position.set(x,y,z);m.rotation.set(rx,0,rz);g.add(m);return m}
 function cy(g,r,h,c,x,y,z,rz=0){const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,h,20),M(c));m.position.set(x,y,z);m.rotation.z=rz;g.add(m);return m}
-function limb(g,x,y,len,c,hc,rz){const p=new THREE.Group();p.position.set(x,y,0);cy(p,.11,len,c,0,-len/2,0);sp(p,.16,c,0,-.025,0,1,1,1);sp(p,.125,c,0,-len*.55,0,1,1,1);sp(p,.15,hc,0,-len,0,1,.9,1.2);p.rotation.z=rz||0;g.add(p);return p}
+function limb(g,x,y,len,c,hc,rz){const p=new THREE.Group();p.position.set(x,y,0);if(rz!==undefined){const arm=new THREE.Mesh(new THREE.CylinderGeometry(.14,.105,len,20,1),M(c));arm.position.y=-len/2;p.add(arm);sp(p,.17,c,0,-.015,-.02,1.1,.92,.82,0);sp(p,.115,hc,0,-len,-.015,.9,1.08,.9,0)}else{cy(p,.11,len,c,0,-len/2,0);sp(p,.16,c,0,-.025,0,1,1,1);sp(p,.125,c,0,-len*.55,0,1,1,1);sp(p,.15,hc,0,-len,0,1,.9,1.2)}p.rotation.z=rz||0;g.add(p);return p}
 function makeAmbientFlyers(){flyers=[];
  for(let i=0;i<5;i++){const bird=new THREE.Group(),wingL=new THREE.Group(),wingR=new THREE.Group();sp(bird,.13,0x546a76,0,0,0,1.5,.5,.5,0);sp(bird,.09,0x617b83,.16,.03,-.01,1,.75,.7,0);cn(bird,.07,.18,0xe5b456,.28,.01,-.01,0,-Math.PI/2);
   const left=new THREE.Mesh(new THREE.SphereGeometry(.22,10,7),M(i%2?0x536d78:0x70858a));left.scale.set(1.2,.12,.65);left.position.x=-.14;wingL.add(left);const right=left.clone();right.position.x=.14;wingR.add(right);wingL.position.set(-.08,.04,0);wingR.position.set(.08,.04,0);bird.add(wingL,wingR);
@@ -2556,34 +2751,65 @@ function animateFlyers(t){flyers.forEach(f=>{const u=f.userData;if(u.kind==="bir
  else{const span=((t*.003+u.phase)%(34)+34)%34;f.position.x=-17+span;f.position.y=u.baseY+Math.sin(t*.001+u.phase)*.22;f.rotation.y=0}})}
 function hatOn(b,id,shoeLegs){if(!id)return;
  if(id==="shoes_spark"||id==="shoes_bloom"||id==="roller_skates"){const shoe=id==="shoes_spark"?0x36a9ed:id==="shoes_bloom"?0xff72a8:0x7867d8,trim=id==="shoes_spark"?0xffd34d:id==="shoes_bloom"?0xffe6a8:0xff9ecb;(shoeLegs||[]).forEach(l=>{sp(l,.24,shoe,0,-.46,-.08,1,.62,1.6,0);sp(l,.15,trim,0,-.4,-.23,1,.48,.75,0);sp(l,.07,0xffffff,0,-.4,-.31,1,.48,.5,0);if(id==="shoes_spark")sp(l,.065,0xffe05e,0,-.37,-.35,1,1,.45,0);else if(id==="shoes_bloom")for(let k=0;k<5;k++){const a=k*Math.PI*2/5;sp(l,.035,0xfff5cf,Math.cos(a)*.06,-.4+Math.sin(a)*.06,-.36,1,1,.5,0)}else{sp(l,.28,0x554576,0,-.52,-.1,1,.22,1.45,0);[-1,1].forEach(side=>{[-.2,.06].forEach(z=>{sp(l,.07,0x536b83,side*.17,-.55,z,1,1,.72,0);sp(l,.035,0xffdf6c,side*.2,-.55,z-.015,1,1,.75,0)})});sp(l,.055,0xfff0a8,0,-.47,-.34,1,1,.6,0)}});return}
- const g=new THREE.Group(),gold=0xffc928,pink=0xff5e9d;g.position.set(0,2.5,0);
+ const g=new THREE.Group(),gold=0xffc928,pink=0xff5e9d;g.position.set(0,2.5,0);const stitchedStrap=(points,color,width=.035)=>{const path=new THREE.CatmullRomCurve3(points.map(([x,y,z])=>new THREE.Vector3(x,y,z))),strap=new THREE.Mesh(new THREE.TubeGeometry(path,16,width,8,false),M(color));g.add(strap);return strap};
  if(id==="cap"){sp(g,.52,0xff425f,0,.08,0,1,.62,.9,0);sp(g,.52,0xff294e,0,-.12,-.28,1,.12,.7,0);sp(g,.48,0xff6c7d,0,.18,-.03,1,.7,.95,0);sp(g,.1,0xfff39a,0,.12,-.57,1,1,.25,0)}
  if(id==="crown"){cy(g,.44,.22,gold,0,.03,0);cy(g,.37,.09,0xffe786,0,.17,0);for(let k=0;k<5;k++){const a=k*1.2566;cn(g,.1,.33,gold,Math.cos(a)*.4,.29,Math.sin(a)*.4);sp(g,.045,k%2?0xff5b9c:0x55d7d0,Math.cos(a)*.4,.38,Math.sin(a)*.4,1,1,.65,0)}sp(g,.1,0xff5b9c,0,.16,-.4,1,1,.45,0)}
  if(id==="wiz"){cy(g,.62,.12,0x8b55ff,0,-.08,0);cn(g,.43,.98,0x7044eb,0,.42,0);sp(g,.1,0xffe45c,0,.05,-.51,1,1,.3,0);for(let k=0;k<2;k++)sp(g,.055,0xfff5aa,(k?1:-1)*.25,.04,-.3,1,1,.5,0)}
  if(id==="halo"){const t=new THREE.Mesh(new THREE.TorusGeometry(.4,.075,12,36),M(0xffc928));t.rotation.x=Math.PI/2;t.position.y=.42;g.add(t);sp(g,.09,0xfff06a,0,.38,0,1,.7,1,0)}
  if(id==="bow"){sp(g,.28,pink,-.22,.02,0,1,.75,.32);sp(g,.28,0xff82b6,.22,.02,0,1,.75,.32);sp(g,.12,0xffd445,0,.02,-.08,1,1,.6,0);cn(g,.12,.28,pink,-.1,-.19,-.02,Math.PI,0);cn(g,.12,.28,pink,.1,-.19,-.02,Math.PI,0)}
  if(id==="glasses"){g.position.set(0,1.95,0);[-1,1].forEach(s=>{const r=new THREE.Mesh(new THREE.TorusGeometry(.16,.035,10,24),M(0x5c4ba7));r.position.set(s*.2,.08,-.69);g.add(r)});cy(g,.025,.27,0xffc928,0,.08,-.69,Math.PI/2);cy(g,.035,.28,0x5c4ba7,-.39,.08,-.65,Math.PI/2);cy(g,.035,.28,0x5c4ba7,.39,.08,-.65,Math.PI/2)}
- if(id==="flower"){g.position.set(-.48,2.35,-.3);for(let k=0;k<6;k++){const a=k*Math.PI/3;sp(g,.13,k%2?0xff75b1:0xffa3cc,Math.cos(a)*.16,Math.sin(a)*.16,0,1,1,.65,0)}sp(g,.11,0xffd334,0,0,-.06,1,1,.65,0);sp(g,.07,0xfff5c5,-.05,.04,-.13,1,1,.5,0)}
- if(id==="backpack"){g.position.set(0,0,.58);sp(g,.37,0x50c7f5,0,1.25,0,1,.95,.48,0);sp(g,.3,0x297fe0,0,1.32,-.1,1,.9,.42,0);sp(g,.11,0xffdf45,0,1.35,-.24,1,1,.4,0);for(let s of [-1,1])cy(g,.055,.62,0xff9f43,s*.29,1.25,-.08,-s*.2)}
- if(id==="bag_bunny"){g.position.set(0,0,.58);sp(g,.4,0xff8fbd,0,1.27,0,1,.95,.5,0);sp(g,.29,0xffb5d1,0,1.31,-.15,1,.72,.4,0);sp(g,.09,0xffdf65,0,1.33,-.33,1,1,.45,0);[-1,1].forEach(s=>{cy(g,.09,.55,0xff6d9e,s*.18,1.82,-.02,s*.12);sp(g,.1,0xffc7dc,s*.18,2.1,-.02,1,1.7,.7,0);cy(g,.045,.58,0xffc6df,s*.32,1.25,-.12,-s*.18)})}
- if(id==="bag_cloud"){g.position.set(0,0,.58);sp(g,.42,0x50cdb9,0,1.27,0,1,.95,.48,0);sp(g,.3,0x9bf2df,0,1.33,-.16,1,.72,.4,0);[-1,1].forEach(s=>sp(g,.11,0xffffff,s*.12,1.55,-.26,1,1,.7,0));sp(g,.09,0xffd84d,0,1.31,-.33,1,1,.4,0);[-1,1].forEach(s=>cy(g,.05,.6,0x468f94,s*.32,1.24,-.08,-s*.2))}
+ if(id==="flower"){const x=-.35,y=2.27,headZ=-.64*.84*Math.sqrt(Math.max(.02,1-(x/(.64*.98))**2-((y-1.95)/(.64*.78))**2));g.position.set(x,y,0);for(let k=0;k<6;k++){const a=k*Math.PI/3;sp(g,.13,k%2?0xff75b1:0xffa3cc,Math.cos(a)*.13,Math.sin(a)*.13,headZ-.025,1,1,.65,0)}sp(g,.095,0xffd334,0,0,headZ-.1,1,1,.65,0);sp(g,.06,0xfff5c5,-.025,.025,headZ-.15,1,1,.5,0)}
+ if(id==="backpack"){g.position.set(0,0,.58);sp(g,.37,0x50c7f5,0,1.25,0,1,.95,.48,0);sp(g,.3,0x297fe0,0,1.32,-.1,1,.9,.42,0);sp(g,.11,0xffdf45,0,1.35,-.24,1,1,.4,0);const seam=new THREE.Mesh(new THREE.TorusGeometry(.24,.018,6,20),M(0x9fe5f4));seam.position.set(0,1.34,-.23);g.add(seam);cy(g,.025,.17,0x477f9f,0,1.19,-.255);[-1,1].forEach(side=>{const points=[new THREE.Vector3(side*.23,1.65,-.91),new THREE.Vector3(side*.34,1.48,-.94),new THREE.Vector3(side*.34,1.24,-.93),new THREE.Vector3(side*.27,1.04,-.9)],strap=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points),16,.035,8,false),M(0xff9f43));g.add(strap);sp(g,.045,0xffd77e,side*.34,1.31,-.955,1,1,.65,0)})}
+ if(id==="bag_bunny"){g.position.set(0,0,.58);sp(g,.4,0xff8fbd,0,1.27,0,1,.95,.5,0);sp(g,.29,0xffb5d1,0,1.31,-.15,1,.72,.4,0);sp(g,.09,0xffdf65,0,1.33,-.33,1,1,.45,0);[-1,1].forEach(s=>{cy(g,.09,.55,0xff6d9e,s*.18,1.82,-.02,s*.12);sp(g,.1,0xffc7dc,s*.18,2.1,-.02,1,1.7,.7,0);stitchedStrap([[s*.22,1.65,-.91],[s*.34,1.43,-.94],[s*.33,1.18,-.93],[s*.26,1.02,-.9]],0xffc6df,.032)})}
+ if(id==="bag_cloud"){g.position.set(0,0,.58);sp(g,.42,0x50cdb9,0,1.27,0,1,.95,.48,0);sp(g,.3,0x9bf2df,0,1.33,-.16,1,.72,.4,0);[-1,1].forEach(s=>sp(g,.11,0xffffff,s*.12,1.55,-.26,1,1,.7,0));sp(g,.09,0xffd84d,0,1.31,-.33,1,1,.4,0);[-1,1].forEach(s=>stitchedStrap([[s*.22,1.65,-.91],[s*.34,1.43,-.94],[s*.33,1.18,-.93],[s*.26,1.02,-.9]],0x468f94,.032))}
  b.add(g)}
-function mkChar(i,hatId){const C=CH[i],g=new THREE.Group(),b=new THREE.Group(),L=C.l||C.b,W=0xffffff,f=C.f,SH=f==="beaver"?0xff6fae:f==="bear"?0x638bd2:f==="owl"?0x42c6c1:f==="axolotl"?0x69d7cc:f==="lion"?0xffc247:f==="starbot"?0x9fe5df:f==="monkey"?0xe9aa6b:f==="miley"?0xff77a8:f==="navi"?0x47c9c4:[0xff3864,0x168cff,0xff8a00,0x8b5cf6,0x12b981,0xf04472][i%6],skin=f==="starbot"?0xa8edf0:f==="monkey"?0xf1c58b:f==="miley"?0xfff3ef:f==="navi"?0x9ce8df:[0xffdabc,0xc88965,0xf0c7a1,0xe5ad7f,0xffdfc5,0xf2c09b][i%6],hair=f==="starbot"?0x176b7b:f==="monkey"?0x543a2d:f==="miley"?0x1d1d25:f==="navi"?0x176b75:[0x674457,0x3e302b,0x805a46,0x3d3a54,0x795948,0x473943][i%6];g.add(b);bodyG=b;auraG=null;
- sp(b,.55,C.b,0,1,0,1,1.05,.85);sp(b,.36,C.k||0xfff3d6,0,.95,-.3,.9,1,.5,0);sp(b,.64,C.h,0,1.95,0,1.08,.95,1);
- const face=new THREE.Group();face.position.set(0,1.98,-.49);b.add(face);sp(face,.43,skin,0,0,0,.88,.86,.68,0);
- const eye=x=>{sp(face,.108,W,x,.035,-.26,1,1.12,.66,0);sp(face,.057,0x354158,x,.035,-.335,1,1.08,.66,0);sp(face,.022,W,x+.024,.07,-.38,1,1,.8,0);sp(face,.09,hair,x,.2,-.2,1.2,.25,.38,0)};
- const nose=(color=0xb57461)=>sp(face,.065,color,0,-.115,-.34,1.1,.8,.78,0);
+function applyUniform(body,arms,legs,uniform,wearSkirt,specialBearBadge=false){
+ const fabric=M(uniform.shirt),trim=M(uniform.accent),pants=M(uniform.bottom);
+ const shirt=new THREE.Mesh(new THREE.CylinderGeometry(.43,.55,.82,28,1),fabric);shirt.position.set(0,1.03,-.12);shirt.scale.z=.95;body.add(shirt);
+ const shirtFrontZ=(x,y)=>{const t=Math.max(0,Math.min(1,(y-.62)/.82)),radius=.55+(.43-.55)*t;return-.12-.95*Math.sqrt(Math.max(.005,radius*radius-x*x))};
+ const collar=new THREE.Mesh(new THREE.TorusGeometry(.145,.03,8,24),trim);collar.position.set(0,1.39,-.55);collar.rotation.x=Math.PI/2;body.add(collar);
+ arms.forEach(arm=>{const sleeve=new THREE.Mesh(new THREE.CylinderGeometry(.19,.18,.5,18,1),fabric);sleeve.position.set(0,-.16,-.035);arm.add(sleeve);const cuff=new THREE.Mesh(new THREE.TorusGeometry(.18,.016,6,18),trim);cuff.position.set(0,-.405,-.035);cuff.rotation.x=Math.PI/2;arm.add(cuff)});
+ legs.forEach(leg=>{if(!wearSkirt){const trouser=new THREE.Mesh(new THREE.CylinderGeometry(.145,.125,.36,18,1),pants);trouser.position.set(0,-.215,-.006);leg.add(trouser);const seam=new THREE.Mesh(new THREE.BoxGeometry(.012,.29,.012),trim);seam.position.set(.105,-.21,-.105);leg.add(seam)}});
+ [-1,1].forEach(side=>{const x=side*.305,y=1.16,lapel=new THREE.Mesh(new THREE.BoxGeometry(.055,.34,.022),trim);lapel.position.set(x,y,shirtFrontZ(x,y)-.004);lapel.rotation.z=-side*.16;body.add(lapel)});
+ for(let row=0;row<3;row++){const y=1.23-row*.105,button=sp(body,.018,uniform.accent,.035,y,shirtFrontZ(.035,y)-.006,1,1,.65,0);button.renderOrder=2}
+ if(!specialBearBadge){const badgeX=-.245,badgeY=1.13,badge=sp(body,.058,uniform.accent,badgeX,badgeY,shirtFrontZ(badgeX,badgeY)-.008,1,1,.2,0);badge.renderOrder=2;sp(body,.022,0xfff5dc,badgeX,badgeY+.015,shirtFrontZ(badgeX,badgeY+.015)-.018,1,1,.18,0)}
+ const tieNeeded=/^uniform-college-(bsed|bsa|bsba|bsce|bscrim)$/.test(uniform.id);
+ if(tieNeeded){const knot=sp(body,.045,uniform.accent,0,1.28,shirtFrontZ(0,1.28)-.006,1,.85,.4,0);knot.renderOrder=2;const tie=new THREE.Mesh(new THREE.BoxGeometry(.055,.24,.024),trim);tie.position.set(0,1.13,shirtFrontZ(0,1.13)-.006);body.add(tie);const tip=sp(body,.033,uniform.accent,0,1.005,shirtFrontZ(0,1.005)-.007,1,1.25,.4,0);tip.renderOrder=2}
+ if(uniform.id!=="uniform-elementary"){[-1,1].forEach(side=>{const x=side*.23,pocket=new THREE.Mesh(new THREE.BoxGeometry(.14,.11,.018),trim);pocket.position.set(x,1.01,shirtFrontZ(x,1.01)-.004);body.add(pocket);const pocketLining=new THREE.Mesh(new THREE.BoxGeometry(.12,.018,.018),fabric);pocketLining.position.set(x,1.065,shirtFrontZ(x,1.065)-.004);body.add(pocketLining)})}
+}
+function mkChar(i,hatId,uniformId){const C=CH[i],g=new THREE.Group(),b=new THREE.Group(),L=C.l||C.b,W=0xffffff,f=C.f,uniform=UNIFORMS.find(item=>item.id===(uniformId===undefined?SV.uniform:uniformId)),SH=f==="beaver"?0x9bd5f3:f==="bear"?0xf5f2ed:f==="owl"?0x42c6c1:f==="axolotl"?0x69d7cc:f==="lion"?0xffc247:f==="starbot"?0x9fe5df:f==="monkey"?0xe9aa6b:f==="miley"?0xff77a8:f==="navi"?0x47c9c4:f==="jazzmin"?0xffa4c6:f==="kent"?0x403f49:[0xff3864,0x168cff,0xff8a00,0x8b5cf6,0x12b981,0xf04472][i%6],skin=f==="starbot"?0xa8edf0:f==="monkey"?0xf1c58b:f==="miley"?0xfff3e8:f==="jazzmin"?0xffffff:f==="kent"?0xe49b7e:f==="bear"?0xd9a17f:f==="navi"?0x9ce8df:[0xffdabc,0xc88965,0xf0c7a1,0xe5ad7f,0xffdfc5,0xf2c09b][i%6],hair=f==="starbot"?0x176b7b:f==="monkey"?0x543a2d:f==="miley"?0x1d1d25:f==="bear"?0x242126:f==="navi"?0x176b75:f==="jazzmin"?0x855769:f==="kent"?0x302a32:[0x674457,0x3e302b,0x805a46,0x3d3a54,0x795948,0x473943][i%6];g.add(b);bodyG=b;auraG=null;
+ sp(b,.55,f==="kent"?0xb9a777:f==="beaver"?0x9bd5f3:f==="bear"?0xf5f2ed:C.b,0,1,0,.92,1.02,.72);if(f!=="kent")sp(b,.36,f==="beaver"?0x9bd5f3:f==="bear"?0xf5f2ed:C.k||0xfff3d6,0,.95,-.3,.88,1,.46,0);sp(b,f==="kent"?.68:.64,C.h,0,1.95,0,f==="kent"?.96:.98,f==="kent"?.72:.78,f==="kent"?.82:.84,0);
+ const face=new THREE.Group();face.position.set(0,1.98,-.49);b.add(face);sp(face,f==="kent"?.47:.43,skin,0,0,0,f==="kent"?.88:.82,f==="kent"?.80:.78,f==="kent"?.58:.60,0);
+ const faceRadius=f==="kent"?.47:.43,faceScaleX=f==="kent"?.88:.82,faceScaleY=f==="kent"?.80:.78,faceScaleZ=f==="kent"?.58:.60;
+ const faceSurfaceZ=(x,y)=>-faceRadius*faceScaleZ*Math.sqrt(Math.max(.015,1-(x/(faceRadius*faceScaleX))**2-(y/(faceRadius*faceScaleY))**2));
+ const eye=x=>{sp(face,.108,W,x,.035,-.22,1,1.12,.5,0);sp(face,.057,0x354158,x,.035,-.272,1,1.08,.42,0);sp(face,.022,W,x+.024,.07,-.295,1,1,.4,0);sp(face,.09,hair,x,.2,faceSurfaceZ(x,.2)-.012,1.2,.25,.38,0)};
+ const nose=(color=0xb57461)=>sp(face,f==="beaver"?.042:f==="bear"?.05:.065,color,0,-.115,faceSurfaceZ(0,-.115)-(f==="beaver"?.01:.016),f==="beaver"?1:1.1,.8,.5,0);
  if(f==="starbot")sp(face,.38,0x176b7b,0,0,-.17,.9,.68,.5,0);
- eye(-.2);eye(.2);sp(face,.075,0xffa4aa,-.29,-.13,-.18,1,.7,.5,0);sp(face,.075,0xffa4aa,.29,-.13,-.18,1,.7,.5,0);nose(f==="starbot"?0xffcf70:f==="bear"||f==="beaver"?0x493023:f==="peng"?0xff9638:0xb57461);
- const mouthPoints=[];for(let i=0;i<=8;i++){const t=-1+i/4,x=t*.095,y=-.245+.05*t*t,z=-.43*.68*Math.sqrt(Math.max(.1,1-x*x/Math.pow(.43*.88,2)-y*y/Math.pow(.43*.86,2)));mouthPoints.push(new THREE.Vector3(x,y,z-.012))}
- const mouthCurve=new THREE.CatmullRomCurve3(mouthPoints),mouth=new THREE.Mesh(new THREE.TubeGeometry(mouthCurve,24,.014,8,false),new THREE.MeshBasicMaterial({color:0x8d5260}));face.add(mouth);
- sp(b,.27,hair,0,2.28,-.61,.95,.38,.45,0);sp(b,.14,hair,-.2,2.24,-.68,1,.55,.5,0);sp(b,.14,hair,.18,2.24,-.68,1,.55,.5,0);
- sp(b,.37,SH,0,1.12,-.31,1,.95,.45,0);cn(b,.09,.16,0xfff3d6,-.13,1.39,-.47,Math.PI,0);cn(b,.09,.16,0xfff3d6,.13,1.39,-.47,Math.PI,0);
- cy(b,.045,.25,0xffd66e,0,1.2,-.54);cn(b,.05,.12,0xffd66e,0,1.01,-.54,Math.PI,0);
- sp(b,.07,0xffd66e,-.25,1.13,-.54,1,1,.35,0);
- sp(b,.3,0xffd43b,0,1.1,.42,1,1.1,.7);
- const fc=f==="peng"?0xfd7e14:L;legs=[limb(b,-.22,.62,.42,L,fc),limb(b,.22,.62,.42,L,fc)];arms=[limb(b,-.62,1.4,.5,L,L,.25),limb(b,.62,1.4,.5,L,L,-.25)];
- if(f==="cat"||f==="fox")[-1,1].forEach(s=>{cn(b,.22,.45,C.h,s*.4,2.6,0,0,-s*.35);if(f==="fox")cn(b,.1,.16,0x2b2b2b,s*.47,2.8,0,0,-s*.35)});
+ eye(-.2);eye(.2);if(f!=="kent"){[-1,1].forEach(side=>sp(face,.075,0xffa4aa,side*.29,-.13,faceSurfaceZ(side*.29,-.13)-.012,1,.7,.5,0))}if(f==="kent")sp(face,.057,0xd88777,0,-.13,-.29,1,.8,.58,0);else nose(f==="starbot"?0xffcf70:f==="beaver"?0xc7866f:f==="bear"?0xb87961:f==="peng"?0xff9638:f==="jazzmin"?0xff8aa7:0xb57461);
+ const mouthPoints=[];for(let i=0;i<=8;i++){const t=-1+i/4,x=t*.095,y=-.245+.05*t*t,z=faceSurfaceZ(x,y)-.008;mouthPoints.push(new THREE.Vector3(x,y,z))}
+ if(f==="kent")sp(face,.1,0x522d37,0,-.27,-.25,1.12,.72,.3,0);
+ else{const mouthCurve=new THREE.CatmullRomCurve3(mouthPoints),mouth=new THREE.Mesh(new THREE.TubeGeometry(mouthCurve,24,f==="jazzmin"?.018:.014,8,false),new THREE.MeshBasicMaterial({color:f==="jazzmin"?0xa84767:0x8d5260}));face.add(mouth)}
+ if(f!=="jazzmin"&&f!=="kent"){
+  const headFrontZ=(x,y)=>-.64*.84*Math.sqrt(Math.max(.015,1-(x/(.64*.98))**2-((y-1.95)/(.64*.78))**2));
+  const frontLock=(radius,x,y,sx,sy,sz)=>sp(b,radius,hair,x,y,headFrontZ(x,y)-radius*sz*1.07+.012,sx,sy,sz);
+  frontLock(.27,0,2.28,.95,.38,.45);frontLock(.14,-.2,2.24,1,.55,.5);frontLock(.14,.18,2.24,1,.55,.5);
+ }
+ if(f!=="kent"){if(!uniform)sp(b,.37,SH,0,1.12,-.31,1,.95,.45,0);if(f==="bear"){[-1,1].forEach(side=>sp(b,.022,0xf5f2ed,-.25+side*.022,1.145,-.57,1,1,.45,0))}else if(!uniform){cn(b,.09,.16,0xfff3d6,-.13,1.39,-.47,Math.PI,0);cn(b,.09,.16,0xfff3d6,.13,1.39,-.47,Math.PI,0);const uniformAccent=f==="beaver"?0x244a7c:0xffd66e;cy(b,.045,.25,uniformAccent,0,1.2,-.54);cn(b,.05,.12,uniformAccent,0,1.01,-.54,Math.PI,0);sp(b,.07,uniformAccent,-.25,1.13,-.54,1,1,.35,0)}sp(b,.3,0xffd43b,0,1.1,.42,1,1.1,.7)}
+ const fc=f==="peng"?0xfd7e14:L;legs=[limb(b,-.22,.62,.42,L,fc),limb(b,.22,.62,.42,L,fc)]; const armBase=f==="kent"?0xb9a777:SH,armHand=skin;arms=[limb(b,-.50,1.34,.5,armBase,armHand,-.18),limb(b,.50,1.34,.5,armBase,armHand,.18)];
+  if(f==="kent"){
+   arms.forEach(a=>{a.position.z=-.15;const cuff=new THREE.Mesh(new THREE.TorusGeometry(.105,.018,8,18),M(0xa9916e));cuff.position.set(0,-.43,0);cuff.rotation.x=Math.PI/2;a.add(cuff);[-1,0,1].forEach(k=>sp(a,.03,skin,k*.045,-.54,-.12,1,1.45,.9,0))});
+   const rose=new THREE.Group(),stem=new THREE.Mesh(new THREE.CylinderGeometry(.014,.02,.36,10),M(0x397d4a));stem.position.set(0,.17,-.015);rose.add(stem);
+   [-1,1].forEach(side=>{const leaf=sp(rose,.038,0x4c9a58,side*.035,.12,-.035,.7,1.8,.55,side*.55);leaf.rotation.z=side*.45;const vein=new THREE.CatmullRomCurve3([new THREE.Vector3(0,.04,-.055),new THREE.Vector3(side*.025,.12,-.055),new THREE.Vector3(side*.045,.19,-.04)]);rose.add(new THREE.Mesh(new THREE.TubeGeometry(vein,8,.004,4,false),M(0x8db85a)))});
+   const bloom=new THREE.Group();bloom.position.set(0,.37,-.025);
+   for(let petal=0;petal<5;petal++){const angle=petal*Math.PI*2/5,layer=sp(bloom,.044,petal%2?0xd53c5c:0xe84e6b,Math.cos(angle)*.038,Math.sin(angle)*.038,0,1.12,.9,.92,0);layer.rotation.z=angle}
+   for(let petal=0;petal<4;petal++){const angle=petal*Math.PI/2+.3,inner=sp(bloom,.03,petal%2?0xc52c52:0xec627a,Math.cos(angle)*.019,Math.sin(angle)*.019,-.023,1.1,.92,.9,0);inner.rotation.z=angle}
+   const calyx=new THREE.Mesh(new THREE.ConeGeometry(.045,.1,8),M(0x397d4a));calyx.position.set(0,-.045,0);calyx.rotation.x=Math.PI;bloom.add(calyx);
+   const spiral=new THREE.CatmullRomCurve3([new THREE.Vector3(-.018,-.012,-.052),new THREE.Vector3(.006,.008,-.055),new THREE.Vector3(.02,-.004,-.05),new THREE.Vector3(.006,-.02,-.048)]);bloom.add(new THREE.Mesh(new THREE.TubeGeometry(spiral,12,.006,5,false),M(0x9d2444)));
+   sp(bloom,.022,0xf18591,0,.005,-.05,1,.85,.7,0);rose.add(bloom);rose.position.set(0,-.52,-.13);arms[1].add(rose);
+   [-1,1].forEach(side=>sp(arms[1],.035,skin,side*.035,-.49,-.205,1,1.45,.75,side*.2));
+   sp(arms[1],.038,skin,.065,-.46,-.19,1.1,.88,.78,-.45);
+  }
+ if(f==="cat"||f==="fox")[-1,1].forEach(s=>{cn(b,.22,.45,C.h,s*.4,2.54,0,0,-s*.35);if(f==="fox")cn(b,.1,.16,0x2b2b2b,s*.47,2.74,0,0,-s*.35)});
  if(f==="cat")for(let k=0;k<3;k++)sp(b,.11,C.b,0,.8+k*.16,.55+k*.1,1,1,1);
  if(f==="fox"){sp(face,.14,W,-.14,-.18,-.28,1.2,.75,.55,0);sp(face,.14,W,.14,-.18,-.28,1.2,.75,.55,0)}
  if(f==="bunny")[-1,1].forEach(s=>{sp(b,.17,C.h,s*.22,2.9,0,1,3,.7);sp(b,.09,0xff9ecb,s*.22,2.9,-.08,1,2.6,.5,0)});
@@ -2592,8 +2818,52 @@ function mkChar(i,hatId){const C=CH[i],g=new THREE.Group(),b=new THREE.Group(),L
   sp(b,.68,0x191920,0,2.03,.02,1.12,1.04,.98);
   sp(b,.17,0xff6fa8,0,2.42,-.62,1,.9,.28,0);
   [-1,1].forEach(side=>sp(b,.055,0xffe7a5,side*.09,2.42,-.69,1,1,.28,0));
+  const skirtMat=M(uniform?uniform.bottom:0x34323d);skirtMat.side=THREE.DoubleSide;
+  const skirt=new THREE.Mesh(new THREE.CylinderGeometry(.4,.6,.42,20,1,true),skirtMat);skirt.position.set(0,.76,-.04);b.add(skirt);
+  const skirtHem=new THREE.Mesh(new THREE.TorusGeometry(.58,.018,6,24),M(0xff77a8));skirtHem.position.set(0,.55,-.04);skirtHem.rotation.x=Math.PI/2;b.add(skirtHem);
+  [-.7,-.35,0,.35,.7].forEach(angle=>{const points=[];for(let step=0;step<=4;step++){const y=.94-step*.09,radius=.4+(.97-y)/.42*.2;points.push(new THREE.Vector3(Math.sin(angle)*radius,y,-Math.cos(angle)*radius-.047))}const pleat=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points),8,.008,5,false),M(0xff77a8));b.add(pleat)});
   const cape=new THREE.Mesh(new THREE.ConeGeometry(.54,.72,12),M(0x31303a));cape.position.set(0,1.09,.5);cape.rotation.x=Math.PI;cape.scale.set(1,.75,.3);b.add(cape);
   [-1,1].forEach(side=>sp(b,.095,0xff77a8,side*.33,1.15,-.56,1,1,.36,0));
+ }
+ if(f==="jazzmin"){
+  [-1,1].forEach(side=>{const ear=sp(b,.19,0xffa6c8,side*.31,2.82,-.01,.92,2.05,.72,0);ear.rotation.z=-side*.08;const inner=sp(b,.085,0xffe5ef,side*.31,2.83,-.105,.9,1.72,.45,0);inner.rotation.z=-side*.08});
+  const skirtMat=M(uniform?uniform.bottom:0xff82b6);skirtMat.side=THREE.DoubleSide;const skirt=new THREE.Mesh(new THREE.CylinderGeometry(.42,.68,.42,20,1,true),skirtMat);skirt.position.set(0,.76,-.07);b.add(skirt);
+  cy(b,.44,.07,0xffd5e6,0,.97,-.07);
+  const hem=new THREE.Mesh(new THREE.TorusGeometry(.66,.025,6,24),M(0xffe1eb));hem.position.set(0,.55,-.07);hem.rotation.x=Math.PI/2;b.add(hem);
+  [-.65,-.32,0,.32,.65].forEach(angle=>cy(b,.012,.24,0xffd5e6,Math.sin(angle)*.54,.74,-Math.cos(angle)*.54-.07));
+  sp(b,.13,0xff75a8,-.44,2.68,-.19,1.25,.58,.34,-.55);sp(b,.13,0xffa4c6,-.25,2.68,-.19,1.25,.58,.34,.55);sp(b,.065,0xffe16b,-.345,2.68,-.25,1,1,.45,0);
+  sp(b,.55,0x527f89,0,2.48,-.46,1.05,.16,.28,0);
+  sp(b,.105,0xffd36e,-.37,2.48,-.46,1.1,.9,.42,0);
+  sp(b,.37,0x7d80b8,0,1.18,-.34,1,.92,.35,0);
+  sp(b,.11,0xffd36e,0,1.22,-.58,1,1,.4,0);
+  sp(b,.22,0x8b86c8,.53,1.32,.42,1,.95,.55,0);
+  sp(b,.15,0xc8b7ee,.53,1.35,.49,1,.92,.55,0);
+  sp(b,.075,0xffd36e,.53,1.36,.56,1,1,.45,0);
+  [-1,1].forEach(side=>{const strap=cy(b,.035,.68,0x8b86c8,side*.28,1.42,-.49,side*.3);strap.rotation.z=side*.28});
+  [-1,1].forEach(side=>{for(let lash=0;lash<3;lash++){const x=side*(.14+lash*.055),y=lash===1?.105:.085;sp(face,.018,0x63495b,x,y,-.375,1,.16,1,side*.45)}});
+ }
+ if(f==="kent"){
+  const hairDark=0x211d25,hairMid=0x302a35,hairLight=0x49404c;
+  [-1,1].forEach(side=>{sp(face,.095,skin,side*.43,-.015,-.015,.82,1,.62,0);sp(face,.035,0xd99f91,side*.455,-.015,-.065,.8,1,.42,0)});
+  sp(b,.57,hairDark,0,2.51,-.015,1.08,.91,.9);
+  sp(b,.48,hairDark,0,2.28,.14,1.02,.74,.58,0);
+  [-1,1].forEach(side=>{sp(b,.16,hairMid,side*.34,2.16,.18,.82,1.18,.7,0);sp(b,.095,hairDark,side*.43,2.02,.16,.72,1.05,.62,0)});
+  [-1,1].forEach(side=>{const sideLock=sp(b,.31,hairDark,side*.39,2.43,-.015,1.1,1.18,1.02);sideLock.rotation.z=-side*.12});
+  [[-.48,2.68,-.27,.15,.46,-.25,-.34],[-.34,2.78,-.29,.15,.5,-.3,-.25],[-.17,2.82,-.3,.14,.46,-.26,-.12],[.02,2.84,-.3,.15,.5,-.32,.08],[.22,2.78,-.28,.15,.48,-.28,.24],[.4,2.68,-.24,.15,.44,-.22,.34],[-.46,2.69,-.2,.16,.45,-.35,-.55],[.46,2.69,-.2,.16,.45,-.35,.55]].forEach(([x,y,z,r,h,rx,rz],index)=>cn(b,r,h,index%2?hairDark:hairMid,x,y,z,rx,rz));
+  [[-.42,2.34,-.53,.125,.34,-.12,Math.PI+.22],[-.25,2.31,-.57,.12,.37,-.08,Math.PI+.12],[-.06,2.32,-.58,.13,.39,-.08,Math.PI-.03],[.15,2.33,-.56,.12,.36,-.1,Math.PI-.16],[.34,2.36,-.51,.12,.32,-.12,Math.PI-.24]].forEach(([x,y,z,r,h,rx,rz],index)=>cn(b,r,h,index%2?hairDark:hairMid,x,y,z,rx,rz));
+  [[[-.43,2.48,-.43],[-.36,2.65,-.48],[-.19,2.79,-.45],[-.04,2.87,-.37]],[[-.23,2.48,-.52],[-.14,2.63,-.53],[.05,2.76,-.48],[.22,2.79,-.39]],[[.03,2.47,-.53],[.13,2.62,-.52],[.3,2.72,-.42],[.4,2.7,-.31]]].forEach((points,index)=>{const strand=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points.map(([x,y,z])=>new THREE.Vector3(x,y,z))),16,.012,6,false),M(index===1?hairLight:hairMid));b.add(strand)});
+  [-1,1].forEach(side=>{const x=side*.21;sp(face,.17,0x10141b,x,.035,-.345,1.3,.66,.3,0);const rim=new THREE.Mesh(new THREE.TorusGeometry(.174,.025,8,28),M(0x262832));rim.position.set(x,.035,-.36);rim.scale.set(1.3,.7,1);face.add(rim);sp(face,.018,0xaab7c5,x-.095,.09,-.397,1,.8,.35,0)});
+  const bridge=new THREE.Mesh(new THREE.BoxGeometry(.12,.04,.045),M(0x171a21));bridge.position.set(0,.035,-.36);face.add(bridge);
+  [-1,1].forEach(side=>{const arm=new THREE.Mesh(new THREE.BoxGeometry(.18,.035,.035),M(0x171a21));arm.position.set(side*.405,.045,-.26);arm.rotation.y=side*.16;face.add(arm)});
+  sp(face,.016,0xf2a697,0,-.115,-.337,1,.7,.42,0);
+  sp(face,.055,0xf04c84,0,-.315,-.265,.92,1.12,.34,0);
+  sp(face,.009,0xd53570,0,-.355,-.282,1,.8,.5,0);
+  [[.46,.53,.35,1.28,0xb9a777],[.53,.53,.23,.99,0xf2efe8],[.53,.39,.39,.68,0x292a31]].forEach(([top,bottom,height,y,color])=>{const band=new THREE.Mesh(new THREE.CylinderGeometry(top,bottom,height,28,1),M(color));band.position.set(0,y,0);b.add(band)});
+  const collar=new THREE.Mesh(new THREE.TorusGeometry(.45,.035,8,28),M(0xa89573));collar.position.set(0,1.45,0);collar.rotation.x=Math.PI/2;b.add(collar);
+  for(let row=0;row<4;row++)for(let col=-2;col<=2;col++){const x=col*.13+(row%2)*.045,y=1.16+row*.07,z=-.4675*Math.sqrt(Math.max(.08,1-(x*x)/(.55*.55)-((y-1)*(y-1))/(.5775*.5775)))-.01,knit=new THREE.Mesh(new THREE.BoxGeometry(.026,.008,.008),M(row%2?0xc7b68f:0xd0c1a0));knit.position.set(x,y,z);knit.rotation.z=(row+col)%2?.22:-.22;b.add(knit)}
+  [-1,1].forEach(side=>{sp(b,.15,0xcac7c3,side*.22,.09,-.18,.95,.22,1.35,0);sp(b,.16,0xf6f5f2,side*.22,.15,-.21,.92,.46,1.35,0);sp(b,.1,0xe9e6e2,side*.22,.17,-.36,1.12,.45,.9,0);[-1,1].forEach(lace=>{const laceA=new THREE.Mesh(new THREE.BoxGeometry(.075,.012,.012),M(0xc3c2c2)),laceB=new THREE.Mesh(new THREE.BoxGeometry(.075,.012,.012),M(0xc3c2c2));laceA.position.set(side*.22+lace*.025,.218,-.4);laceA.rotation.z=lace*.35;laceB.position.set(side*.22-lace*.025,.231,-.4);laceB.rotation.z=-lace*.35;b.add(laceA,laceB)})});
+  const sparkleShape=new THREE.Shape();for(let point=0;point<8;point++){const angle=-Math.PI/2+point*Math.PI/4,radius=point%2===0?.105:.035,x=Math.cos(angle)*radius,y=Math.sin(angle)*radius;if(point===0)sparkleShape.moveTo(x,y);else sparkleShape.lineTo(x,y)}sparkleShape.closePath();
+  [[-.78,2.4,-.54,0xffd66e],[.78,2.62,-.42,0xff82a7],[.73,1.48,-.57,0xffd66e]].forEach(([x,y,z,color])=>{const sparkle=new THREE.Mesh(new THREE.ExtrudeGeometry(sparkleShape,{depth:.045,bevelEnabled:true,bevelThickness:.012,bevelSize:.01,bevelSegments:1,steps:1}),M(color));sparkle.position.set(x,y,z);sparkle.rotation.z=x<0?-.18:.16;g.add(sparkle);sp(g,.025,0xffffff,x,y,z-.015,1,1,.55,0)});
  }
  if(f==="navi"){
   [-1,1].forEach(side=>{const finShape=new THREE.Shape();finShape.moveTo(0,0);finShape.quadraticCurveTo(.34,-.03,.62,.34);finShape.quadraticCurveTo(.44,.53,.14,.38);finShape.quadraticCurveTo(.06,.22,0,0);const fin=new THREE.Mesh(new THREE.ShapeGeometry(finShape,12),new THREE.MeshToonMaterial({color:side<0?0x47c9c4:0x63ddd0,side:THREE.DoubleSide}));fin.position.set(side*.48,.86,-.18);fin.scale.x=side;b.add(fin);sp(b,.075,0xffd778,side*.55,1.18,-.34,1,1,.55,0)});
@@ -2602,23 +2872,62 @@ function mkChar(i,hatId){const C=CH[i],g=new THREE.Group(),b=new THREE.Group(),L
   [-1,1].forEach(side=>sp(b,.06,0x8ff0dc,side*.34,2.52,-.05,1,1.7,.8,0));
  }
  if(f==="panda")[-1,1].forEach(s=>sp(b,.22,0x2b2b2b,s*.46,2.5,0,1,1,.7));
- if(f==="robot"){cy(b,.04,.4,0x868e96,0,2.7,0);sp(b,.1,0xff6b6b,0,2.95,0);[-1,1].forEach(s=>sp(b,.12,0x868e96,s*.68,1.95,0,.6,1,1))}
+ if(f==="robot"){cy(b,.04,.4,0x868e96,0,2.62,0);sp(b,.1,0xff6b6b,0,2.86,0);[-1,1].forEach(s=>sp(b,.12,0x868e96,s*.68,1.95,0,.6,1,1))}
  if(f==="dino"){for(let k=0;k<4;k++)cn(b,.12,.28,0xfab005,0,2.65-k*.38,.2+k*.22,.5,0);cn(b,.3,1,C.b,0,.7,.9,Math.PI/2+.3,0)}
  if(f==="peng")cn(face,.1,.25,0xfd7e14,0,-.08,-.2,-Math.PI/2,0);
  if(f==="drag"){[-1,1].forEach(s=>{cn(b,.1,.4,0xffe066,s*.3,2.65,0,0,-s*.3);sp(b,.5,0xff8787,s*.75,1.4,.35,.2,1,1.3)});for(let k=0;k<3;k++)cn(b,.1,.25,0xffe066,0,2.6-k*.4,.2+k*.25,.5,0);cn(b,.25,.9,C.b,0,.7,.9,Math.PI/2+.3,0)}
- if(f==="uni"){cn(b,.1,.6,0xffd43b,0,2.9,-.15,-.15,0);for(let k=0;k<4;k++)sp(b,.16,[0xff9ecb,0xb197fc,0x74c0fc,0xff9ecb][k],0,2.5-k*.35,.45+k*.05,1,1,.8);[-1,1].forEach(s=>cn(b,.12,.3,W,s*.4,2.62,0,0,-s*.3));sp(b,.3,0xb197fc,0,.9,.7,.5,1,1.3)}
+ if(f==="uni"){cn(b,.1,.6,0xffd43b,0,2.68,-.15,-.15,0);for(let k=0;k<4;k++)sp(b,.16,[0xff9ecb,0xb197fc,0x74c0fc,0xff9ecb][k],0,2.5-k*.35,.45+k*.05,1,1,.8);[-1,1].forEach(s=>cn(b,.12,.3,W,s*.4,2.62,0,0,-s*.3));sp(b,.3,0xb197fc,0,.9,.7,.5,1,1.3)}
  if(f==="monkey"){
   [-1,1].forEach(s=>{sp(b,.22,C.h,s*.55,2.05,.02,1.1,1,.75);sp(b,.12,0xf1c58b,s*.57,2.05,-.12,1,1,.55,0)});
   sp(face,.15,0xf1c58b,-.13,-.17,-.25,1.1,.8,.65,0);sp(face,.15,0xf1c58b,.13,-.17,-.25,1.1,.8,.65,0);sp(face,.075,0x543a2d,0,-.12,-.37,1.1,.8,.7,0);
   const tail=new THREE.Group();tail.position.set(.35,.68,.5);b.add(tail);const tailPath=new THREE.CatmullRomCurve3([new THREE.Vector3(0,0,0),new THREE.Vector3(.2,-.12,0),new THREE.Vector3(.37,.02,.02),new THREE.Vector3(.3,.22,.02),new THREE.Vector3(.13,.2,.02)]);tail.add(new THREE.Mesh(new THREE.TubeGeometry(tailPath,20,.075,8,false),M(0x75472f)))
  }
  if(f==="tiger"){const stripe=C.id==="mico"?0x555966:0x51352d;[-1,1].forEach(s=>{cn(b,.18,.3,C.h,s*.4,2.52,0,0,-s*.25);sp(face,.055,stripe,s*.29,.12,-.21,.55,1,.5,0);sp(face,.06,stripe,s*.34,-.03,-.22,.55,1,.5,0);sp(b,.075,stripe,s*.42,.97,-.43,.5,1,.5,0)});sp(face,.12,0xfff1c2,0,-.18,-.23,1.6,.7,.4,0);if(C.id==="mico"){[-1,0,1].forEach(s=>sp(face,.035,stripe,s*.12,.3,-.25,.48,2.3,.4,0));[-1,1].forEach(s=>sp(b,.045,stripe,s*.47,1.14,-.27,.55,2.8,.4,0))}}
- if(f==="frog"){[-1,1].forEach(s=>{sp(face,.19,C.h,s*.24,.22,-.2,1,1,.9);sp(face,.125,W,s*.24,.24,-.29,1,1,.65,0);sp(face,.062,0x354158,s*.24,.24,-.365,1,1,.55,0);sp(face,.024,W,s*.265,.27,-.405,1,1,.5,0)});sp(face,.13,0x8bf0bb,0,-.24,-.23,1.7,1,.38,0)}
- if(f==="beaver"){[-1,1].forEach(s=>{sp(b,.19,C.h,s*.48,2.48,.02,1,1,.75);sp(b,.095,0xffd49a,s*.48,2.48,-.11,1,1,.6,0)});sp(face,.16,0xc17a45,-.12,-.15,-.2,1.2,.8,.9,0);sp(face,.16,0xc17a45,.12,-.15,-.2,1.2,.8,.9,0);[-1,1].forEach(s=>{const tooth=new THREE.Mesh(new THREE.BoxGeometry(.085,.15,.06),M(0xfff7dc));tooth.position.set(s*.05,-.27,-.32);face.add(tooth)});sp(b,.4,0x70442f,0,.72,.72,1.25,.62,.35);[-1,1].forEach(s=>{sp(b,.18,hair,s*.5,2.35,-.18,1.1,1,.8);cy(b,.045,.12,0xff6fae,s*.5,2.39,-.2);sp(b,.105,hair,s*.59,2.14,-.16,1.15,1.35,.85)});const skirt=new THREE.Mesh(new THREE.CylinderGeometry(.42,.54,.27,20),M(0xff78b4));skirt.position.set(0,.71,0);b.add(skirt)}
- if(f==="bear"){[-1,1].forEach(s=>{sp(b,.2,C.h,s*.46,2.49,.02,1,1,.8);sp(b,.105,0xf1bd91,s*.46,2.49,-.13,1,1,.65,0)});sp(face,.19,0xe8c59d,0,-.14,-.19,1.25,.82,.8,0);sp(face,.13,0x493023,0,-.1,-.28,1.15,.85,.85,0);sp(face,.11,0xf2ddbb,0,-.24,-.23,1.2,.75,.7,0);sp(b,.16,0x8a5839,0,1.2,-.51,1.2,.85,.5,0)}
+ if(f==="frog"){[-1,1].forEach(s=>{sp(face,.19,C.h,s*.24,.22,-.16,1,1,.9);sp(face,.125,W,s*.24,.24,-.205,1,1,.65,0);sp(face,.062,0x354158,s*.24,.24,-.265,1,1,.55,0);sp(face,.024,W,s*.265,.27,-.295,1,1,.5,0)});sp(face,.13,0x8bf0bb,0,-.24,-.23,1.7,1,.38,0)}
+ if(f==="beaver"){
+  [-1,1].forEach(side=>{
+   const ear=sp(b,.17,C.h,side*.32,2.36,-.153,.82,.95,.72,0),inner=sp(b,.08,0xffd49a,side*.32,2.36,-.258,.72,.82,.55,0);ear.rotation.z=-side*.08;inner.rotation.z=-side*.08;
+  });
+  [-1,1].forEach(side=>{
+   const pony=new THREE.Group();sp(pony,.18,hair,side*.045,-.72,0,1.05,4.25,.78,0);
+   pony.position.set(side*.44,2.31,-.1);pony.rotation.z=-side*.14;b.add(pony);
+   const band=cy(pony,.055,.13,0x244a7c,0,-.1,-.02);band.rotation.z=-side*.14;
+   sp(pony,.045,hair,side*.035,-.5,-.02,1,1.2,.7,0);
+   [-1,1].forEach(loop=>{const bowLoop=sp(pony,.065,0x9bd5f3,loop*.055,-.1,-.07,1.35,.55,.55,loop*.45);bowLoop.rotation.z=loop*.25});
+   sp(pony,.032,0x244a7c,0,-.1,-.1,1,1,.5,0);
+   const shine=[new THREE.Vector3(side*.06,-.25,-.12),new THREE.Vector3(side*.075,-.52,-.13),new THREE.Vector3(side*.09,-.8,-.12),new THREE.Vector3(side*.12,-1.08,-.08)];
+   pony.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(shine),12,.009,5,false),M(0x9b746b)));
+   sp(b,.13,hair,side*.44,2.42,-.22,1,.95,.75,0);
+  });
+  sp(face,.055,0xffa4b5,-.29,-.10,-.402,1,.72,.45,0);sp(face,.055,0xffa4b5,.29,-.10,-.402,1,.72,.45,0);
+  [-1,1].forEach(side=>{
+   const centerX=side*.16,centerY=.035,halfWidth=.14,halfHeight=.07;
+   const glassesSurfaceZ=(x,y)=>{let z=faceSurfaceZ(x,y);[-.2,.2].forEach(eyeX=>{const dx=(x-eyeX)/.108,dy=(y-.035)/(.108*1.12),distance=dx*dx+dy*dy;if(distance<1)z=Math.min(z,-.22-.108*.5*Math.sqrt(1-distance))});return z-.008};
+   const points=Array.from({length:48},(_,index)=>{const angle=index*Math.PI*2/48,cos=Math.cos(angle),sin=Math.sin(angle),x=centerX+halfWidth*Math.sign(cos)*Math.sqrt(Math.abs(cos)),y=centerY+halfHeight*Math.sign(sin)*Math.sqrt(Math.abs(sin));return new THREE.Vector3(x,y,glassesSurfaceZ(x,y))});
+   const frame=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points,true,"centripetal"),48,.009,6,true),M(0xb08a62));face.add(frame);
+   const templePoints=[new THREE.Vector3(side*.29,.035,glassesSurfaceZ(side*.29,.035)),new THREE.Vector3(side*.345,.025,faceSurfaceZ(side*.345,.025)-.006),new THREE.Vector3(side*.4,.015,-.015),new THREE.Vector3(side*.46,0,.07)];
+   const temple=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(templePoints),16,.007,5,false),M(0xb08a62));face.add(temple);
+  });
+  const bridgePoints=[new THREE.Vector3(-.03,.035,faceSurfaceZ(-.03,.035)-.009),new THREE.Vector3(0,.045,faceSurfaceZ(0,.045)-.009),new THREE.Vector3(.03,.035,faceSurfaceZ(.03,.035)-.009)];
+  face.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(bridgePoints),8,.009,6,false),M(0xb08a62)));
+  const skirtMat=M(uniform?uniform.bottom:0x183a68);skirtMat.side=THREE.DoubleSide;
+  const skirt=new THREE.Mesh(new THREE.CylinderGeometry(.42,.68,.46,20,1,true),skirtMat);skirt.position.set(0,.72,-.04);b.add(skirt);
+  cy(b,.44,.07,0x9bd5f3,0,.94,-.04);
+  const hem=new THREE.Mesh(new THREE.TorusGeometry(.65,.022,6,24),M(0x9bd5f3));hem.position.set(0,.49,-.04);hem.rotation.x=Math.PI/2;b.add(hem);
+  [-.65,-.32,0,.32,.65].forEach(angle=>cy(b,.012,.24,0x527ba8,Math.sin(angle)*.53,.69,-Math.cos(angle)*.53-.04));
+ }
+ if(f==="bear"){
+  [-1,1].forEach(side=>{sp(b,.15,0x594231,side*.43,2.64,.015,1.08,1,.78);sp(b,.075,0xd0a17b,side*.43,2.65,-.105,.9,.95,.48,0)});
+  sp(b,.52,0x15161a,0,2.47,.045,1.08,.44,.9,0);
+  sp(b,.36,0x101115,0,2.36,.42,1.22,.13,.48,0);
+  sp(b,.31,0x101115,0,2.31,-.34,1.35,.17,.22,0);
+  const capBuckle=new THREE.Mesh(new THREE.BoxGeometry(.075,.048,.025),M(0x474950));capBuckle.position.set(0,2.31,-.416);b.add(capBuckle);
+  const trousers=new THREE.Mesh(new THREE.CylinderGeometry(.36,.44,.32,24,1),M(0x243b62));trousers.position.set(0,.59,-.035);trousers.scale.z=.82;b.add(trousers);
+  legs.forEach(leg=>{const trouser=new THREE.Mesh(new THREE.CylinderGeometry(.15,.14,.4,18,1),M(0x243b62));trouser.position.set(0,-.21,-.012);leg.add(trouser)});
+ }
  if(f==="owl"){
   [-1,1].forEach(s=>{cn(b,.16,.42,0x584184,s*.4,2.6,.02,0,-s*.28);sp(b,.1,0xffdf8f,s*.4,2.52,-.13,1,.75,.55,0)});
-  [-1,1].forEach(s=>{sp(face,.245,0xffe6b2,s*.2,.04,-.29,1.1,1.15,.4,0);sp(face,.13,0x4a6682,s*.2,.05,-.47,1,1,.38,0);sp(face,.045,0xffdf70,s*.2,.045,-.52,1,1,.5,0)});
+  [-1,1].forEach(s=>{sp(face,.245,0xffe6b2,s*.2,.04,-.205,1.1,1.15,.4,0);sp(face,.13,0x4a6682,s*.2,.05,-.275,1,1,.38,0);sp(face,.045,0xffdf70,s*.2,.045,-.32,1,1,.5,0)});
   cn(face,.12,.19,0xffc956,0,-.12,-.4,-Math.PI/2,0);
   for(let k=0;k<5;k++)sp(b,.16,k%2?0xa98cda:0x8062bd,(k-2)*.16,1.58+Math.abs(k-2)*.07,-.52,1,1.1,.42,0);
   const cape=new THREE.Mesh(new THREE.ConeGeometry(.52,.78,8),M(0x51417f));cape.position.set(0,1.17,.54);cape.rotation.x=Math.PI;cape.scale.set(1,.72,.28);b.add(cape);
@@ -2642,17 +2951,31 @@ function mkChar(i,hatId){const C=CH[i],g=new THREE.Group(),b=new THREE.Group(),L
   for(let k=0;k<4;k++)sp(tail,.055,0xffd05c,(k-1.5)*.07,.47,-.09,1,1,.6,0);
  }
  if(f==="starbot"){
-  const antenna=new THREE.Group();antenna.position.set(0,2.52,0);b.add(antenna);cy(antenna,.045,.36,0xd7f3ee,0,.18,0);sp(antenna,.13,0xffcf70,0,.4,0,1,1,.75,0);sp(antenna,.055,0xffffff,-.035,.43,-.07,1,1,.65,0);
+  const antenna=new THREE.Group();antenna.position.set(0,2.43,0);b.add(antenna);cy(antenna,.045,.36,0xd7f3ee,0,.18,0);sp(antenna,.13,0xffcf70,0,.4,0,1,1,.75,0);sp(antenna,.055,0xffffff,-.035,.43,-.07,1,1,.65,0);
   [-1,1].forEach(s=>{const thruster=new THREE.Group();thruster.position.set(s*.64,1.88,.02);thruster.rotation.z=s*.1;b.add(thruster);sp(thruster,.2,0x176b7b,0,0,0,.85,1.15,.85,0);cy(thruster,.095,.2,0xd7f3ee,0,-.1,-.03,Math.PI/2);sp(thruster,.095,0xffa964,0,-.21,-.03,1,1,.55,0)});
   const core=new THREE.Mesh(new THREE.TorusGeometry(.23,.045,8,24),M(0xffcf70));core.position.set(0,1.13,-.4);b.add(core);
   const star=sp(b,.13,0xffcf70,0,1.13,-.44,1,.75,.32,0);star.rotation.z=Math.PI/4;
   for(let k=0;k<3;k++)sp(b,.045,0x67d9e3,-.13+k*.13,1.49,-.48,1,1,.35,0)
  }
- legs.forEach(l=>{cy(l,.13,.22,SH,0,-.1,0);sp(l,.19,0xffffff,0,-.45,-.08,1,.55,1.55);sp(l,.17,SH,0,-.4,-.06,1,.6,1.4);cy(l,.1,.05,0x2b2b2b,0,-.5,-.18).rotation.x=Math.PI/2});
- arms.forEach(a=>{cy(a,.14,.14,SH,0,-.1,0);[-1,0,1].forEach(k=>sp(a,.045,L,k*.065,-.6,-.05,1,1.3,1,0))});
- cy(b,.52,.1,0x2b2b2b,0,.68,0);sp(b,.1,0xffd43b,0,.68,-.5,1,.8,.4,0);cy(b,.03,.7,SH,0,1.15,-.5);sp(b,.12,SH,-.28,.95,-.46,1,.7,.4,0);
- sp(b,.34,SH,0,1.2,.5,1,1.25,.6);cy(b,.04,.5,0x2b2b2b,-.3,1.2,.3);cy(b,.04,.5,0x2b2b2b,.3,1.2,.3);
- [-1,1].forEach(s=>sp(b,.1,0x2b2b2b,s*.22,2.26,-.56,1.7,.3,.5,0));
+ if(f!=="kent"){
+  legs.forEach(l=>{cy(l,.13,.22,f==="bear"?0x70472d:SH,0,-.1,0);if(f==="beaver"){cy(l,.105,.18,0xffffff,0,-.29,-.015);cy(l,.11,.025,0xdceeff,0,-.19,-.015)}const darkShoe=f==="beaver"||f==="bear";sp(l,.19,darkShoe?0x171b27:0xffffff,0,-.45,-.08,1,.55,1.55);sp(l,.17,darkShoe?0x202431:SH,0,-.4,-.06,1,.6,1.4);cy(l,.1,.05,0x171b27,0,-.5,-.18).rotation.x=Math.PI/2;if(f==="beaver"||f==="bear")[-1,1].forEach(side=>{const lace=new THREE.Mesh(new THREE.BoxGeometry(.075,.014,.014),M(0xf4f7ff));lace.position.set(side*.04,-.42,-.393);lace.rotation.z=side*.28;l.add(lace)})});
+  arms.forEach(a=>{[-1,0,1].forEach(k=>sp(a,.04,skin,k*.05,-.535,-.1,1,1.4,.95,0));[-1,1].forEach(side=>sp(a,.035,skin,side*.075,-.48,-.1,1,1.1,.95,0))});
+  if(!uniform){const beltY=f==="bear"?.57:.68,belt=cy(b,f==="bear"?.4:.52,.1,0x2b2b2b,0,beltY,0);if(f==="bear")belt.scale.set(.92,1,.72);sp(b,.1,0xffd43b,0,beltY,f==="bear"?-.29:-.5,1,.8,.4,0);if(f!=="bear"){cy(b,.03,.7,SH,0,1.15,-.5);sp(b,.12,SH,-.28,.95,-.46,1,.7,.4,0)}}
+  sp(b,.34,SH,0,1.2,.5,1,1.25,.6);cy(b,.04,.5,0x2b2b2b,-.3,1.2,.3);cy(b,.04,.5,0x2b2b2b,.3,1.2,.3);
+  [-1,1].forEach(s=>sp(b,.1,0x2b2b2b,s*.22,2.26,-.56,1.7,.3,.5,0));
+ }
+ if(uniform)applyUniform(b,arms,legs,f==="bear"?Object.assign({},uniform,{bottom:0x243b62}):uniform,C.gender==="female",f==="bear");
+ if(f==="bear"){
+  const bearShirtFront=(x,y)=>{if(uniform){const t=Math.max(0,Math.min(1,(y-.62)/.82)),radius=.55+(.43-.55)*t;return-.12-.95*Math.sqrt(Math.max(.005,radius*radius-x*x))}return-.31-.37*.45*Math.sqrt(Math.max(.005,1-(x/.37)**2-((y-1.12)/(.37*.95))**2))};
+  const badgeX=-.25,badgeY=1.13,badgeSurface=bearShirtFront(badgeX,badgeY);
+  sp(b,.076,0x173b67,badgeX,badgeY,badgeSurface-.008,1,1,.2,0);
+  sp(b,.053,0xffd447,badgeX,badgeY,badgeSurface-.018,1,1,.2,0);
+  const tieShape=new THREE.Shape();tieShape.moveTo(-.035,.13);tieShape.lineTo(.035,.13);tieShape.lineTo(.052,-.08);tieShape.lineTo(0,-.15);tieShape.lineTo(-.052,-.08);tieShape.closePath();
+  const tieGeometry=new THREE.ExtrudeGeometry(tieShape,{depth:.02,bevelEnabled:false}),tieVertices=tieGeometry.attributes.position;
+  for(let vertex=0;vertex<tieVertices.count;vertex++){const x=tieVertices.getX(vertex),y=tieVertices.getY(vertex)+1.16,z=tieVertices.getZ(vertex);tieVertices.setY(vertex,y);tieVertices.setZ(vertex,bearShirtFront(x,y)-.012+z)}
+  tieGeometry.computeVertexNormals();const tieMaterial=M(0x243b62);tieMaterial.side=THREE.DoubleSide;b.add(new THREE.Mesh(tieGeometry,tieMaterial));
+  const knotY=1.31;sp(b,.041,0x173b67,0,knotY,bearShirtFront(0,knotY)-.012,1,.8,.25,0);sp(b,.03,0x243b62,0,knotY,bearShirtFront(0,knotY)-.022,1,.8,.25,0)
+ }
  hatOn(b,hatId===undefined?SV.hat:hatId,legs);
  if(C.id==="mico"){
   const aura=new THREE.Group();aura.position.set(0,1.48,.72);b.add(aura);
@@ -2661,6 +2984,7 @@ function mkChar(i,hatId){const C=CH[i],g=new THREE.Group(),b=new THREE.Group(),L
  }
  const headPivot=1.95,headRig=new THREE.Group();headRig.position.y=headPivot;b.add(headRig);
  b.children.slice().forEach(part=>{if(part!==headRig&&part.position.y>=1.55){part.position.y-=headPivot;headRig.add(part)}});
+ if(C.id==="miley")headRig.scale.setScalar(.94);
  headG=headRig;return g}
 const avatarCache=new Map();let avatarScene,avatarCamera,avatarTarget;
 function avatarPortrait(i){if(avatarCache.has(i))return avatarCache.get(i);if(!ren)throw new Error("3D renderer is not ready for character portraits");
@@ -2692,9 +3016,9 @@ function graduationPortrait(i){if(graduationPortraitCache.has(i))return graduati
  const canvas=document.createElement("canvas");canvas.width=width;canvas.height=height;const context=canvas.getContext("2d");if(!context)throw new Error("Could not create the graduation portrait canvas.");const image=context.createImageData(width,height);
  for(let y=0;y<height;y++)image.data.set(pixels.subarray((height-1-y)*width*4,(height-y)*width*4),y*width*4);
  context.putImageData(image,0,0);const source=canvas.toDataURL("image/png");graduationPortraitCache.set(i,source);return source}
-let PV=null,PVHat=null;const drag={on:0,x:0,t:0};
+let PV=null,PVHat=null,PVUniform=null;const drag={on:0,x:0,t:0};
 function setDanceStatus(text){const button=$("#storeDanceTrigger");button.textContent=text;button.setAttribute("aria-label",text==="✨ Tap to dance"?"Play student dance animation":text)}
-function refreshPl(){if(!sc)return;sg=null;lockerDance=null;setDanceStatus("✨ Tap to dance");sc.remove(pl);pl=mkChar(PV!=null?PV:CHi(),PVHat===null?SV.hat:PVHat);pl.rotation.y=Math.PI;sc.add(pl);refreshClassroomStudents()}
+function refreshPl(){if(!sc)return;sg=null;lockerDance=null;setDanceStatus("✨ Tap to dance");sc.remove(pl);pl=mkChar(PV!=null?PV:CHi(),PVHat===null?SV.hat:PVHat,PVUniform===null?SV.uniform:PVUniform);pl.rotation.y=Math.PI;sc.add(pl);refreshClassroomStudents()}
 function seatedStudent(id,seatIndex,selected){const saved={bodyG:bodyG,headG:headG,auraG:auraG,arms:arms,legs:legs},studentIndex=CH.findIndex(character=>character.id===id),hat=selected?(PVHat===null?SV.hat:PVHat):"",model=mkChar(Math.max(0,studentIndex),hat),pose={body:bodyG,head:headG,arms:arms,legs:legs},columns=[-7.2,-2.4,2.4,7.2],rows=[-4.6,-7.3];pose.legs.forEach(leg=>{leg.rotation.x=1.05});pose.arms.forEach((arm,index)=>{arm.rotation.x=1.05;arm.rotation.z=index===0?.12:-.12});model.scale.setScalar(.5);model.position.set(columns[seatIndex%columns.length],.88,rows[Math.floor(seatIndex/columns.length)]);model.rotation.y=0;model.userData.pose=pose;bodyG=saved.bodyG;headG=saved.headG;auraG=saved.auraG;arms=saved.arms;legs=saved.legs;return model}
 function refreshClassroomStudents(){if(!classroomStudents)return;while(classroomStudents.children.length){const student=classroomStudents.children[0];classroomStudents.remove(student);student.traverse(object=>{if(object.geometry)object.geometry.dispose();if(object.material){const materials=Array.isArray(object.material)?object.material:[object.material];materials.forEach(material=>{if(material!==OL)material.dispose()})}})}const selected=CH[PV!=null?PV:CHi()].id,roster=Array.from(new Set([SV.ch,...SV.own])).filter(id=>id!==selected&&CH.some(character=>character.id===id)).slice(0,8);roster.forEach((id,index)=>classroomStudents.add(seatedStudent(id,index,false)))}
 function updateClassroomStudents(time){if(!classroomStudents)return;classroomStudents.children.forEach((student,index)=>{const pose=student.userData.pose;if(!pose)return;pose.head.position.y=1.95+Math.sin(time*.0015+index)*.025;pose.arms[0].rotation.x=1.05+Math.sin(time*.0018+index)*.025;pose.arms[1].rotation.x=1.05+Math.sin(time*.0018+index+1)*.025})}
@@ -2791,15 +3115,15 @@ function makeClassroom(classroomId=PVRoom||SV.classroom){
  else if(look.hairstyle==="swept"||look.hairstyle==="short-side-part"){[-1,1].forEach(side=>hairTuft(side*.43,2.56,.02,.58,.88,.88));hairTuft(-.18,2.8,.34,1.25,.62,.62)}
  if(look.gender==="woman"){const skirt=new THREE.Mesh(new THREE.CylinderGeometry(.36,.52,.42,18),teacherPaint(look.coat));skirt.position.set(0,1.05,0);teacher.add(skirt);teacherBox(.28,.11,.08,0xfff4e4,-.17,1.81,.42);teacherBox(.28,.11,.08,0xfff4e4,.17,1.81,.42);teacherOrb(.07,look.accent,.32,1.54,.48,.8,1,.65)}
  const iris=[0x496b8c,0x4c755c,0x76505c,0x435f70][styleIndex%4];
- [-1,1].forEach(side=>{teacherOrb(.095,0xfffbef,side*.16,2.64,.51,.92,1.08,.55);teacherOrb(.048,iris,side*.16,2.64,.565,.92,1,.5);teacherOrb(.023,0x293848,side*.16,2.64,.595,.9,1,.5);teacherOrb(.014,0xffffff,side*.16-.012,2.66,.612,1,1,.45);const brow=teacherBox(.2,.045,.04,look.hair,side*.16,2.84,.48);brow.rotation.z=side*(styleIndex%2?.1:-.06);const frame=new THREE.Mesh(new THREE.TorusGeometry(.145,.026,8,24),teacherPaint(look.accent));frame.position.set(side*.16,2.64,.49);teacher.add(frame);teacherOrb(.045,0x344252,side*.16,2.64,.49,.8,1,.6)});
- teacherBox(.12,.035,.035,look.accent,0,2.65,.5);
+ [-1,1].forEach(side=>{teacherOrb(.095,0xfffbef,side*.16,2.64,.4,.92,1.08,.5);teacherOrb(.048,iris,side*.16,2.64,.432,.92,1,.48);teacherOrb(.023,0x293848,side*.16,2.64,.44,.9,1,.45);teacherOrb(.014,0xffffff,side*.16-.012,2.66,.454,1,1,.4);const brow=teacherBox(.2,.045,.04,look.hair,side*.16,2.84,.39);brow.rotation.z=side*(styleIndex%2?.1:-.06);const frame=new THREE.Mesh(new THREE.TorusGeometry(.145,.026,8,24),teacherPaint(look.accent));frame.position.set(side*.16,2.64,.4);teacher.add(frame);teacherOrb(.045,0x344252,side*.16,2.64,.4,.8,1,.5)});
+ teacherBox(.12,.035,.035,look.accent,0,2.65,.45);
  [-1,1].forEach(side=>teacherOrb(.05,look.accent,side*.31,2.49,.45,1.15,.72,.52));teacherOrb(.075,look.skin,0,2.48,.46,.7,1,.65);
- const smileCurve=new THREE.CatmullRomCurve3([new THREE.Vector3(-.12,2.37,.43),new THREE.Vector3(0,2.33,.47),new THREE.Vector3(.12,2.37,.43)]);teacher.add(new THREE.Mesh(new THREE.TubeGeometry(smileCurve,12,.018,6,false),new THREE.MeshBasicMaterial({color:0x9b5555})));
+ const smileCurve=new THREE.CatmullRomCurve3([new THREE.Vector3(-.12,2.37,.36),new THREE.Vector3(0,2.33,.4),new THREE.Vector3(.12,2.37,.36)]);teacher.add(new THREE.Mesh(new THREE.TubeGeometry(smileCurve,12,.018,6,false),new THREE.MeshBasicMaterial({color:0x9b5555})));
  teacherBox(.2,.25,.22,look.skin,0,2.08,0);teacherOrb(.5,look.coat,0,1.48,0,1.12,1.18,.72);
- teacherBox(.28,.18,.055,look.accent,-.17,1.79,.36);teacherBox(.28,.18,.055,look.accent,.17,1.79,.36);
- teacherBox(.1,.56,.07,look.poster,0,1.44,.43);teacherBox(.18,.1,.07,0xf0d37b,0,1.27,.43);
- teacherBox(.15,.16,.09,0xefd37d,-.31,1.62,.48);teacherBox(.15,.16,.09,0xefd37d,.31,1.62,.48);
- [-1,1].forEach(side=>{const arm=new THREE.Group();arm.position.set(side*.62,1.8,.02);teacher.add(arm);const sleeve=new THREE.Mesh(new THREE.CylinderGeometry(.13,.16,.72,14),teacherPaint(look.coat));sleeve.position.y=-.22;arm.add(sleeve);const hand=new THREE.Mesh(new THREE.SphereGeometry(.15,14,10),teacherPaint(look.skin));hand.position.set(side*.08,-.62,.04);arm.add(hand);teacherArms.push(arm)});
+ teacherBox(.28,.18,.045,look.accent,-.17,1.79,.3);teacherBox(.28,.18,.045,look.accent,.17,1.79,.3);
+ teacherBox(.1,.56,.05,look.poster,0,1.44,.34);teacherBox(.18,.1,.05,0xf0d37b,0,1.27,.35);
+ teacherBox(.15,.16,.05,0xefd37d,-.31,1.62,.36);teacherBox(.15,.16,.05,0xefd37d,.31,1.62,.36);
+ [-1,1].forEach(side=>{const arm=new THREE.Group();arm.position.set(side*.52,1.8,.02);teacher.add(arm);const sleeve=new THREE.Mesh(new THREE.CylinderGeometry(.13,.16,.72,14),teacherPaint(look.coat));sleeve.position.set(-side*.04,-.22,0);arm.add(sleeve);const cuff=new THREE.Mesh(new THREE.CylinderGeometry(.15,.15,.1,14),teacherPaint(look.accent));cuff.position.set(-side*.04,-.52,0);arm.add(cuff);const hand=new THREE.Mesh(new THREE.SphereGeometry(.15,14,10),teacherPaint(look.skin));hand.position.set(side*.04,-.62,.04);arm.add(hand);teacherArms.push(arm)});
  [-.24,.24].forEach((x,index)=>{const leg=new THREE.Group();leg.position.set(x,.82,0);teacher.add(leg);const pants=new THREE.Mesh(new THREE.CylinderGeometry(.15,.17,.72,14),teacherPaint(0x526581));pants.position.y=-.24;leg.add(pants);const shoe= new THREE.Mesh(new THREE.BoxGeometry(.34,.14,.48),teacherPaint(0x4d5267));shoe.position.set(index===0?-.04:.04,-.69,.08);leg.add(shoe);teacherLegs.push(leg)});
  const pointer=new THREE.Mesh(new THREE.CylinderGeometry(.018,.028,.95,8),teacherPaint(0xd5a650));pointer.position.set(.14,-.34,.12);pointer.rotation.z=-.52;teacherArms[1].add(pointer);
  teacherBox(.64,.48,.12,0x4b8db5,-.83,1.27,.16);teacherBox(.54,.38,.045,0xfff4d7,-.83,1.27,.24);teacherBox(.045,.31,.02,0xd96e86,-1.03,1.27,.27);
@@ -2842,16 +3166,17 @@ function initThree(){ren=new THREE.WebGLRenderer({canvas:$("#c"),antialias:true}
  pl=mkChar(CHi());pl.rotation.y=Math.PI;sc.add(pl);rs();addEventListener("resize",rs);requestAnimationFrame(idle)}
 function camMode(g){const p=innerWidth<innerHeight;cam.fov=p?78:60;if(g){cam.position.set(0,p?5:4.2,p?8.5:7);cam.lookAt(0,1.2,-8)}else if(classroomMode){cam.position.set(0,p?5.2:4.6,p?9.5:8.5);cam.lookAt(0,2.1,-4.2)}else{cam.position.set(0,2.3,p?6.8:5.8);cam.lookAt(0,.7,0)}cam.updateProjectionMatrix()}
 function rs(){if(!ren)return;ren.setSize(innerWidth,innerHeight,false);ren.setPixelRatio(Math.min(devicePixelRatio,2));cam.aspect=innerWidth/innerHeight;camMode(!!run)}
+function idleGreeting(t){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return 0;const phase=t%8200;if(phase>=1500)return 0;return Math.sin(Math.PI*phase/1500)}
 function idle(t){requestAnimationFrame(idle);if(run||!ren)return;const st=document.querySelector(".screen.on .stage");if(!st)return;const r=st.getBoundingClientRect(),W=innerWidth,H=innerHeight;if(r.bottom<=0||r.height<=0)return;
  const dt=Math.max(0,Math.min(.05,(t-(idle.l||t))/1000));idle.l=t;scen.forEach(o=>{if(o.userData.cloud!==undefined){const k=o.userData.cloud;o.position.x=o.userData.baseX+Math.sin(t/4200+k)*1.5;o.position.y=o.userData.baseY+Math.sin(t/2100+k)*.2}});animateFlyers(t);const storeActive=$("#store").classList.contains("on");updateClassroomTeacher(dt);if(classroomMode)updateClassroomStudents(t);
  if(storeActive&&lockerDance){lockerDance.t=Math.min(lockerDance.d,lockerDance.t+dt);if(lockerDance.t>=lockerDance.d){lockerDance=null;setDanceStatus("✨ Tap to dance")}}
  const dance=storeActive&&!!lockerDance&&!sg&&!drag.on&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
- pl.position.y=0;pl.rotation.x=0;const wave=sg?0:Math.pow(Math.max(0,Math.sin(t/950)),12);
+ pl.position.y=0;pl.rotation.x=0;const greeting=sg||drag.on?0:idleGreeting(t),waveMotion=Math.sin(t*.018);
  if(dance){const beat=lockerDance.t/lockerDance.d*Math.PI*4,groove=Math.sin(beat),tap=Math.sin(beat*1.5);pl.rotation.y=Math.PI+groove*.12;bodyG.position.y=Math.abs(tap)*.13;bodyG.rotation.z=groove*.09;arms[0].rotation.z=.25+Math.max(0,groove)*.82;arms[1].rotation.z=-.25-Math.max(0,-groove)*.82;arms[0].rotation.x=groove*.38;arms[1].rotation.x=-groove*.38;legs[0].rotation.x=Math.max(0,tap)*.4;legs[1].rotation.x=Math.max(0,-tap)*.4}
- else if(storeActive){const fitting=Math.sin(t/2600);if(!drag.on&&performance.now()-drag.t>=1800)pl.rotation.y=Math.PI+Math.sin(t/3000)*.025;bodyG.position.y=Math.sin(t/1700)*.018;bodyG.rotation.z=Math.sin(t/2400)*.015;arms[0].rotation.z=.25+Math.max(0,fitting)*.075;arms[1].rotation.z=-.25-Math.max(0,-fitting)*.05;arms[0].rotation.x=0;arms[1].rotation.x=Math.sin(t/3100)*.025;legs[0].rotation.x=Math.sin(t/2800)*.018;legs[1].rotation.x=-Math.sin(t/2800)*.018}
- else{bodyG.rotation.z=0;if(!sg&&!drag.on&&performance.now()-drag.t>=1800)pl.rotation.y=Math.PI+Math.sin(t/1700)*.12;bodyG.position.y=Math.abs(Math.sin(t/350))*.1;arms[0].rotation.z=.25+Math.sin(t/500)*.08;arms[1].rotation.z=-.25+wave*1.65;arms[0].rotation.x=0;arms[1].rotation.x=wave*(.3+.18*Math.sin(t/80));legs[0].rotation.x=legs[1].rotation.x=0}
+ else if(storeActive){const fitting=Math.sin(t/2600);if(!drag.on&&performance.now()-drag.t>=1800)pl.rotation.y=Math.PI+Math.sin(t/3000)*.025;bodyG.position.y=Math.sin(t/1700)*.018+greeting*.035;bodyG.rotation.z=Math.sin(t/2400)*.015+greeting*waveMotion*.035;arms[0].rotation.z=-.18-Math.max(0,-fitting)*.05;arms[1].rotation.z=.18+greeting*2.25+greeting*waveMotion*.16;arms[0].rotation.x=0;arms[1].rotation.x=greeting*(.42+waveMotion*.12);legs[0].rotation.x=Math.sin(t/2800)*.018;legs[1].rotation.x=-Math.sin(t/2800)*.018}
+ else{bodyG.rotation.z=greeting*waveMotion*.035;if(!sg&&!drag.on&&performance.now()-drag.t>=1800)pl.rotation.y=Math.PI+Math.sin(t/1700)*.12;bodyG.position.y=Math.abs(Math.sin(t/350))*.1+greeting*.035;arms[0].rotation.z=-.18+Math.sin(t/500)*.06;arms[1].rotation.z=.18+greeting*2.25+greeting*waveMotion*.16;arms[0].rotation.x=0;arms[1].rotation.x=greeting*(.42+waveMotion*.12);legs[0].rotation.x=legs[1].rotation.x=0}
  animateRunnerHead(t,dance?1.7:storeActive ? 0.8 : 1.15);sigStep(dt);
- const h=Math.max(1,r.height),y=H-r.bottom;ren.setScissorTest(true);ren.setViewport(0,y,W,h);ren.setScissor(0,y,W,h);cam.aspect=W/h; if(storeActive&&classroomMode){cam.fov=42;cam.position.set(0,6.5,11);cam.lookAt(0,3.8,-5)}else{cam.fov=40;cam.position.set(0,.9,Math.max(5.8,2.8/Math.tan(.35)/Math.max(.3,W/h)));cam.lookAt(0,$("#menu").classList.contains("on")&&innerWidth<=420 ? 0.3 : 0.9,0)}cam.updateProjectionMatrix();ren.render(sc,cam)}
+ const h=Math.max(1,r.height),y=H-r.bottom;ren.setScissorTest(true);ren.setViewport(0,y,W,h);ren.setScissor(0,y,W,h);cam.aspect=W/h;if(storeActive&&classroomMode&&tab==="room"){cam.fov=42;cam.position.set(0,6.5,11);cam.lookAt(0,3.8,-5)}else if(storeActive&&classroomMode&&tab==="ch"){const pov=studentPovTargets[studentPov],distance=Math.max(pov.distance,2.8/Math.tan((pov.fov*Math.PI/180)/2)/Math.max(.3,W/h)*.42);cam.fov=pov.fov;cam.position.set(0,pov.targetY,distance);cam.lookAt(0,pov.targetY,0)}else{cam.fov=40;cam.position.set(0,.9,Math.max(5.8,2.8/Math.tan(.35)/Math.max(.3,W/h)));cam.lookAt(0,$("#menu").classList.contains("on")&&innerWidth<=420 ? 0.3 : 0.9,0)}cam.updateProjectionMatrix();ren.render(sc,cam)}
 function txtTex(t,col){const c=document.createElement("canvas");c.width=512;c.height=300;const x=c.getContext("2d");x.fillStyle="#"+col.toString(16).padStart(6,"0");x.fillRect(0,0,512,300);x.fillStyle="#fffdf5";x.beginPath();x.roundRect(18,18,476,264,28);x.fill();
  const fs=t.length>44?28:t.length>22?36:t.length>10?48:64;x.font="800 "+fs+"px Nunito,sans-serif";x.fillStyle="#2b1b5a";x.textAlign="center";x.textBaseline="middle";
  const L=[];let cur="";t.split(" ").forEach(s=>{if(x.measureText(cur+" "+s).width>440&&cur){L.push(cur);cur=s}else cur=(cur+" "+s).trim()});L.push(cur);
@@ -3000,9 +3325,9 @@ function pw(){const b=$("#pw");b.textContent="";ITEMS.forEach((it,i)=>{const x=d
 function useP(id){const R=run;if(!R||R.paused||SV.inv[id]<1)return;
  if(id==="sh"){if(R.sh)return;R.sh=1;toast("Shield active","#74c0fc")}if(id==="fr"){if(R.fr>0)return;R.fr=6;toast("Time slowed","#a5d8ff")}if(id==="x2"){if(R.x2)return;R.x2=1;toast("Double points next answer","#ffd43b")}
  SV.inv[id]--;save();pw();SFX.pw()}
-function start(label){S.q=S.last.mk();const reviewQuestions=S.last.reviewSession?S.q.slice():[];if(!Array.isArray(S.q)||!S.q.length)throw new Error("This run has no questions to play.");clear(gates);clear(obs);clear(pick);clear(conf.map(c=>c.m));conf=[];PV=null;PVHat=null;refreshPl();pl.rotation.y=0;applyEnv(SV.environment);
+function start(label){if(S.last&&S.last.quickRun)resetQuickRunQuestionDeck();S.q=S.last.mk();const reviewQuestions=S.last.reviewSession?S.q.slice():[];if(!Array.isArray(S.q)||!S.q.length)throw new Error("This run has no questions to play.");clear(gates);clear(obs);clear(pick);clear(conf.map(c=>c.m));conf=[];PV=null;PVHat=null;refreshPl();pl.rotation.y=0;applyEnv(SV.environment);
  const questionTotal=S.last.qp?S.last.qp.n:S.q.length,lives=qpLives(questionTotal);
- run={i:-1,score:0,hp:lives,hpMax:lives,questionTotal,streak:0,coins:0,med:0,lane:1,y:0,vy:0,cr:0,ph:"countdown",pt:.6,t:0,fr:0,countdown:3,countdownShown:3,goHold:0,countdownDone:false,label,qp:S.last.qp||null,studentId:S.last.studentId||SV.ch,customTime:!!(S.last&&S.last.customTime),quickRun:!!(S.last&&S.last.quickRun),quickRunGrade:Number(S.last.quickRunGrade)||Number(S.g)||4,quickRunCourse:S.last.quickRunCourse||"mix",reviewSession:!!S.last.reviewSession,reviewQuestions:reviewQuestions,reviewAnswers:reviewQuestions.map(()=>null),activeQuestion:null};$("#hud").classList.remove("paused");$("#pauseOverlay").hidden=true;ren.setScissorTest(false);ren.setViewport(0,0,innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;camMode(true);hud();pw();$("#startCountdown").hidden=false;$("#startCountdown").textContent="3";scr("g");au();say(0,"excited");music(true,1);last=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}
+ run={i:-1,score:0,ok:0,hp:lives,hpMax:lives,questionTotal,streak:0,coins:0,med:0,lane:1,y:0,vy:0,cr:0,ph:"countdown",pt:.6,t:0,fr:0,countdown:3,countdownShown:3,goHold:0,countdownDone:false,label,qp:S.last.qp||null,studentId:S.last.studentId||SV.ch,customTime:!!(S.last&&S.last.customTime),quickRun:!!(S.last&&S.last.quickRun),quickRunGrade:Number(S.last.quickRunGrade)||Number(S.g)||4,quickRunCourse:S.last.quickRunCourse||"mix",reviewSession:!!S.last.reviewSession,reviewQuestions:reviewQuestions,reviewAnswers:reviewQuestions.map(()=>null),activeQuestion:null};$("#hud").classList.remove("paused");$("#pauseOverlay").hidden=true;ren.setScissorTest(false);ren.setViewport(0,0,innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;camMode(true);hud();pw();$("#startCountdown").hidden=false;$("#startCountdown").textContent="3";scr("g");au();say(0,"excited");music(true,1);last=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}
 function hud(){const score=$("#sc"),coins=$("#co"),medals=$("#mp"),lives=$("#hp"),row=$("#heartRow");score.querySelector("[data-stat-value]").textContent=Number(run.score).toLocaleString();coins.querySelector("[data-stat-value]").textContent=Number(run.coins).toLocaleString();medals.querySelector("[data-stat-value]").textContent=Number(run.med+Math.floor(run.ok/5)).toLocaleString();medals.setAttribute("aria-label","Medal points earned: "+(run.med+Math.floor(run.ok/5)));row.textContent="";for(let i=0;i<run.hpMax;i++){const heart=document.createElement("span");heart.className="heart-icon"+(i<run.hp?"":" empty");heart.textContent=i<run.hp?"♥":"♡";heart.style.animationDelay=(i%5)*.09+"s";row.append(heart)}lives.setAttribute("aria-label","Lives: "+run.hp+" of "+run.hpMax);const sfx=$("#hudSfxToggle");if(sfx){sfx.textContent=mute?"🔇":"🔊";sfx.title=mute?"Sound effects off":"Sound effects on";sfx.setAttribute("aria-label",mute?"Turn sound effects on":"Turn sound effects off")}}
 function nextQ(){if(!S.q.length)S.q=run&&run.quickRun?quickRunQuestionBatch(run.quickRunCourse,run.quickRunGrade,Math.floor(Math.max(0,run.i)/5)+1):S.last.mk();if(!S.q.length)throw new Error("Question generation returned an empty batch.");return S.q.pop()}
 function optsUI(o,ls){const b=$("#opts");b.textContent="";b.style.visibility="visible";b.style.gridTemplateColumns="repeat("+ls.length+",1fr)";o.forEach((t,k)=>{const d=document.createElement("div");d.textContent=t;d.style.background=["#e03131","#1c7ed6","#2f9e44"][ls[k]];d.dataset.l=ls[k];d.onclick=()=>{if(run&&!run.paused){run.lane=ls[k];optHi()}};b.append(d)});optHi()}
