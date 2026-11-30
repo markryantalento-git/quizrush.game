@@ -24,14 +24,14 @@
 
   <h2>Playing the game</h2>
   <ul>
-    <li>You may play locally as a guest. Online sign-in and leaderboard features require an internet connection and a Google or Facebook account.</li>
+    <li>You may play as a guest; guest progress stays on this device. Gifts, free spins, daily reward claims, limited items, cloud sync, and leaderboard features require a signed-in account and, where applicable, an internet connection.</li>
     <li>Keep your player name appropriate and do not impersonate another player or include private or sensitive information.</li>
     <li>Do not attempt to disrupt the service, manipulate leaderboard data, or access another player’s account or data.</li>
     <li>Game progress, scores, and rankings may be changed, reset, delayed, or unavailable. Online scores are submitted by the game client and are not guaranteed to be independently verified.</li>
   </ul>
 
   <h2>Accounts and third-party services</h2>
-  <p>Google and Facebook sign-in are provided through their respective services. Their terms and privacy policies also apply when you use them. You are responsible for securing access to your provider account. Signing out of Quiz Rush does not delete your provider account or existing online game record.</p>
+  <p>Firebase Authentication manages Quiz Rush email/password accounts. Your username is your player display name. Keep your password private; Quiz Rush does not store it in Firestore. Sign-in is session-only, so you must log in again after closing or refreshing the app. Signing out ends the current session but does not delete your account or existing online game record.</p>
 
   <h2>Nearby 1v1 Wi-Fi matches</h2>
   <p>Nearby matches require both players to be on a Wi-Fi network or hotspot that permits direct device-to-device traffic. The players exchange temporary connection codes to pair their browsers; do not share these codes publicly. Some networks block peer connections, and availability can vary by device and browser. No Bluetooth connection is provided by this browser version.</p>

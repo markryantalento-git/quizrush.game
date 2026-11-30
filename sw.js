@@ -1,4 +1,4 @@
-const CACHE_NAME = "quiz-rush-shell-v40";
+const CACHE_NAME = "quiz-rush-shell-v63";
 const APP_SHELL = [
   "./index.html",
   "./Quiz_Rush.html",

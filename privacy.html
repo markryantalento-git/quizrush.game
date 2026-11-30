@@ -23,11 +23,11 @@
   <p><strong>Effective: 2026</strong></p>
 
   <h2>Information stored on your device</h2>
-  <p>Game progress, player name, unlocked items, settings, audio preferences, and your acceptance of these terms are saved in your browser storage so you can continue playing on that device. The app also caches game files for offline play. Clearing browser data may remove local progress, preferences, and the saved acceptance choice.</p>
+  <p>Game progress, player name, unlocked items, settings, audio preferences, your recent typed or uploaded Practice / Review reviewer, and your acceptance of these terms are saved in your browser storage. Guest progress and reviewer content stay on that device. The app can cache game files, but online account features require an internet connection. Clearing browser data may remove local progress, preferences, and the saved acceptance choice.</p>
 
   <h2>When you sign in</h2>
-  <p>Google or Facebook sign-in is handled by Firebase Authentication. The identity provider may provide a display name and account identifier to Firebase. Quiz Rush uses your Firebase user ID as your unique player ID. The game does not receive or store your provider password.</p>
-  <p>If you play online while signed in, Quiz Rush stores a leaderboard profile in Firebase Cloud Firestore containing your player ID, display name, overall level, total points, total stars, and the time of the latest update. Signed-in users can view these leaderboard fields. Guest and offline runs are kept on your device and are not submitted to the online leaderboard.</p>
+  <p>Email and password accounts are managed by Firebase Authentication. Your username is used as your player name, and Quiz Rush uses your Firebase user ID as your unique player ID. Firebase Authentication handles your password; Quiz Rush does not write it to Firestore. The app uses session-only sign-in, so you need to log in again after closing or refreshing the app.</p>
+  <p>Quiz Rush stores a leaderboard profile in Firebase Cloud Firestore containing your player ID, display name, overall level, total points, total stars, and the time of the latest update. Signed-in users can view leaderboard fields. Guest runs and Practice / Review uploads are not submitted to the leaderboard.</p>
 
   <h2>Nearby 1v1 Wi-Fi matches</h2>
   <p>Nearby matches use a direct peer-to-peer WebRTC data connection between the two browsers. The invite/reply codes contain temporary connection details and are not saved to Quiz Rush servers. During a match, the devices exchange quiz questions, answer selections, player names, and scores. Share connection codes only with the intended opponent. Local network addresses may be visible to the connected peer as part of establishing a direct connection.</p>
@@ -39,8 +39,8 @@
   <p>Do not enter sensitive personal information in your player name. If you are under the age where you can consent to online services in your location, use sign-in and online features only with permission from a parent, guardian, or school as applicable.</p>
 
   <h2>Retention and choices</h2>
-  <p>Local information stays in your browser until you clear it. Online leaderboard information remains in the game’s Firebase project while the account record is maintained. You can play as a guest to avoid submitting runs to the online leaderboard. Signing out stops future signed-in syncing on that device, but does not by itself delete the Firebase account or its existing leaderboard record.</p>
-  <p>For a request about an online player record, contact the app publisher through the channel where you received Quiz Rush and include only the player ID needed to identify the record. Do not send passwords or provider credentials.</p>
+  <p>Local information stays in your browser until you clear it. Online leaderboard information remains in the game’s Firebase project while the account record is maintained. Signing out stops future syncing on that device, but does not by itself delete the Firebase account or its existing leaderboard record.</p>
+  <p>For a request about an online player record, contact the app publisher through the channel where you received Quiz Rush and include only the player ID needed to identify the record. Do not send passwords.</p>
 
   <h2>Changes and contact</h2>
   <p>This policy may be updated when the game’s features or services change. The latest version will be available from the game’s Settings. Quiz Rush was created by Mark Ryan Talento.</p>
